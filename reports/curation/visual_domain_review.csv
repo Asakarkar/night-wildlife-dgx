@@ -1,0 +1,859 @@
+relative_path,species,original_domain,recommended_domain,visual_observations,review_reason,confidence
+datasets/raw/day/deer/c7d94992-8c29-11eb-917b-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=65.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7d94995-8c29-11eb-b34a-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=62.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7d94998-8c29-11eb-b49f-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=58.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7d9499b-8c29-11eb-a04a-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=57.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7d9499e-8c29-11eb-98a8-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=57.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7d94a5c-8c29-11eb-a76f-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=183.2, std=20.5).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7d94a5f-8c29-11eb-9b16-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=177.2, std=21.2).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7d94a62-8c29-11eb-81f1-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=151.5, std=26.5); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7e5376d-8c29-11eb-8164-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=41.4, ch_diff=17.09).",day_label_but_very_dark,medium
+datasets/raw/day/deer/c7e5378e-8c29-11eb-b9be-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=49.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7e7998f-8c29-11eb-b803-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=215.2, std=15.4).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7e79995-8c29-11eb-af2d-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=208.1, std=15.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7e79a28-8c29-11eb-a2a5-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=194.0, std=17.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7e79a46-8c29-11eb-89c7-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=182.4, std=19.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7e79a50-8c29-11eb-bb3e-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=218.1, std=15.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7eebe60-8c29-11eb-a574-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=199.2, std=33.0).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7eebeb5-8c29-11eb-ac9b-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=51.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7eebebb-8c29-11eb-bcd0-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=48.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7eec174-8c29-11eb-b55a-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=217.8, std=17.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7eec180-8c29-11eb-9cb3-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=188.1, std=22.5).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7f5e6df-8c29-11eb-83b5-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=209.2, std=28.3).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7f5e6e2-8c29-11eb-a607-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=208.1, std=28.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e6e8-8c29-11eb-ab25-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=199.3, std=31.7).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e706-8c29-11eb-b811-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=181.8, std=32.9).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7f5e709-8c29-11eb-8efc-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=178.7, std=33.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e70c-8c29-11eb-81ce-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=178.0, std=34.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e715-8c29-11eb-b1e4-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=179.3, std=32.9).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e727-8c29-11eb-9a05-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=93.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e72d-8c29-11eb-80db-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=85.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e739-8c29-11eb-b892-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=78.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e73c-8c29-11eb-abfb-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=89.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e75d-8c29-11eb-8732-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=194.9, std=29.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e766-8c29-11eb-96af-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=194.9, std=29.3).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e76f-8c29-11eb-a36b-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=90.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e77e-8c29-11eb-893e-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=87.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e7ba-8c29-11eb-91e6-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=166.6, std=36.0); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7f5e7d8-8c29-11eb-be02-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=116.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e7e1-8c29-11eb-a376-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=203.8, std=27.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e7e4-8c29-11eb-a4ca-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=199.2, std=28.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e7ea-8c29-11eb-a60c-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=190.0, std=31.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e817-8c29-11eb-b185-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=106.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e81a-8c29-11eb-b483-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=97.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e820-8c29-11eb-8e7c-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=108.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e850-8c29-11eb-a1c5-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=115.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e856-8c29-11eb-90b6-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=91.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e865-8c29-11eb-a800-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=200.6, std=21.1).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7f5e86b-8c29-11eb-8ce8-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=68.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e871-8c29-11eb-9f4b-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=69.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e8e7-8c29-11eb-a989-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=219.5, std=22.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e8ea-8c29-11eb-9429-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=179.0, std=35.7); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7f5e8ed-8c29-11eb-bfd4-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=176.0, std=37.5); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7f5e908-8c29-11eb-af2d-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=77.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e90e-8c29-11eb-a3ba-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=82.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e917-8c29-11eb-8913-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=98.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e91d-8c29-11eb-8479-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=109.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f5e927-8c29-11eb-92c7-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=84.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f84c03-8c29-11eb-9b47-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=55.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7f84c0d-8c29-11eb-b199-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=40.9, ch_diff=22.36).",day_label_but_very_dark,medium
+datasets/raw/day/deer/c7f84c13-8c29-11eb-a396-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=153.8, std=38.4); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c7faaa4f-8c29-11eb-9705-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=38.2, ch_diff=16.96).",day_label_but_very_dark,medium
+datasets/raw/day/deer/c7faaa52-8c29-11eb-b121-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=36.6, ch_diff=17.4).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7faaa55-8c29-11eb-9fc0-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=36.9, ch_diff=18.48).",day_label_but_very_dark,medium
+datasets/raw/day/deer/c7faaa6d-8c29-11eb-990d-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=37.6, ch_diff=17.8).",day_label_but_very_dark,medium
+datasets/raw/day/deer/c7faab9c-8c29-11eb-b053-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=75.6, std=42.4); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c7faadd6-8c29-11eb-a89e-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=195.8, std=37.3); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c7faadf1-8c29-11eb-be82-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=39.9, ch_diff=24.74).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7faadfa-8c29-11eb-8f25-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=42.2, ch_diff=21.41).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7fd0c7b-8c29-11eb-b84c-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=43.2, ch_diff=20.15).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff7274-8c29-11eb-ad56-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=76.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7ff7277-8c29-11eb-becb-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=74.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c7ff727d-8c29-11eb-8491-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=165.7, std=32.1).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7ff7280-8c29-11eb-8fcc-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=169.1, std=31.6).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7ff7298-8c29-11eb-952a-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=156.5, std=32.6); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c7ff72a4-8c29-11eb-a63e-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=155.3, std=35.1); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c7ff72ad-8c29-11eb-8a5b-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=162.6, std=42.3); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72b3-8c29-11eb-a68a-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=155.3, std=44.6); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72bc-8c29-11eb-af87-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=146.2, std=46.7); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72ce-8c29-11eb-852d-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=146.4, std=45.4); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72d1-8c29-11eb-a0b3-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=141.1, std=45.8); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72d7-8c29-11eb-a665-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=144.8, std=46.2); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72da-8c29-11eb-bd10-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=157.2, std=41.3); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72e0-8c29-11eb-ad67-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=152.4, std=41.6); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72e3-8c29-11eb-b44f-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=155.9, std=41.2); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72e6-8c29-11eb-993d-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=161.5, std=39.8); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72e9-8c29-11eb-bb51-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=169.2, std=37.2); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72ef-8c29-11eb-a0c8-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=168.1, std=37.3); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72f5-8c29-11eb-9187-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=161.1, std=37.9); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72fb-8c29-11eb-863d-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=163.0, std=38.1); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff72fe-8c29-11eb-88c5-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=171.4, std=36.3); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff7301-8c29-11eb-874f-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=163.4, std=37.6); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff7307-8c29-11eb-805e-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=155.1, std=35.8); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c7ff7468-8c29-11eb-a8a1-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=175.1, std=31.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7ff7471-8c29-11eb-8bd0-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=175.5, std=28.3).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c7ff7474-8c29-11eb-b3d4-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=170.9, std=30.7).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c7ff7477-8c29-11eb-bd49-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=211.8, std=35.5); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c801d356-8c29-11eb-a6d0-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=71.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c801d35f-8c29-11eb-8e66-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=87.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c801d368-8c29-11eb-8de3-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=67.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c801d36e-8c29-11eb-8a3d-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=176.6, std=27.1).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c801d3fb-8c29-11eb-b6aa-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=156.7, std=29.8); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/deer/c8043a32-8c29-11eb-87d2-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=61.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043a3b-8c29-11eb-bb50-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=56.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043a6e-8c29-11eb-826c-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=167.3, std=33.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043a89-8c29-11eb-97b1-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=202.3, std=25.8).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c8043a98-8c29-11eb-a855-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=75.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043aa1-8c29-11eb-8262-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=64.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043aaa-8c29-11eb-b73f-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=187.1, std=26.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ab3-8c29-11eb-83f0-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=175.7, std=28.7).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ab9-8c29-11eb-a103-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=224.2, std=16.2).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043abf-8c29-11eb-b7bb-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=183.5, std=27.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043acb-8c29-11eb-b6cb-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=178.1, std=28.9).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ad4-8c29-11eb-bce5-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=215.3, std=21.9).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ad7-8c29-11eb-8bfa-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=85.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ae9-8c29-11eb-9476-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=181.4, std=29.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043b2b-8c29-11eb-a277-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=212.3, std=21.7).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043b2e-8c29-11eb-852f-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=215.2, std=21.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043b4c-8c29-11eb-a239-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=221.2, std=21.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043c99-8c29-11eb-9e94-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=82.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043c9c-8c29-11eb-a782-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=195.6, std=27.9).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ca2-8c29-11eb-8534-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=73.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ca5-8c29-11eb-8a72-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=69.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8043cdb-8c29-11eb-a962-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=184.6, std=28.8).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043ce4-8c29-11eb-a8a9-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=211.7, std=21.9).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043cf3-8c29-11eb-9c1c-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=216.8, std=24.3).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8043cf9-8c29-11eb-8eb6-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=99.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d09-8c29-11eb-88e5-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=85.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d15-8c29-11eb-8c38-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=192.2, std=27.2).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d1e-8c29-11eb-b928-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=193.2, std=25.6).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c8069d21-8c29-11eb-a1a7-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=167.6, std=34.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d24-8c29-11eb-81aa-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=78.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d2a-8c29-11eb-ade1-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=168.4, std=28.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d2d-8c29-11eb-b2fa-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=79.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d30-8c29-11eb-8251-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=177.2, std=32.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d33-8c29-11eb-81cc-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=183.1, std=29.8).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c8069d45-8c29-11eb-b0e9-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=202.6, std=24.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c808feb1-8c29-11eb-a893-000d3a74c7de.jpg,deer,day,day,"Color foliage under heavy forest canopy shade (Y=34.4, ch_diff=19.31).",day_label_but_very_dark,medium
+datasets/raw/day/deer/c808febd-8c29-11eb-9e40-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=184.8, std=18.5).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c808febe-8c29-11eb-bc5f-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=185.3, std=18.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/deer/c808fec6-8c29-11eb-b3fb-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=186.9, std=17.5).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c808ffb0-8c29-11eb-9c13-000d3a74c7de.jpg,deer,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=178.0, std=20.1).",day_label_but_monochrome_ir,high
+datasets/raw/day/deer/c808ffbc-8c29-11eb-abee-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=145.9, std=29.7); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c8174cab-8c29-11eb-85b2-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=84.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c8174cae-8c29-11eb-9277-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=89.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c819abb4-8c29-11eb-9627-000d3a74c7de.jpg,deer,day,day,"Illumination consistent with day (Y=122.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/deer/c819ac88-8c29-11eb-97dc-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=124.3, std=42.3); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/deer/c819ac9a-8c29-11eb-8aa7-000d3a74c7de.jpg,deer,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=167.8, std=42.5); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0009.jpg,elephant,day,day,"Illumination consistent with day (Y=75.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0020.jpg,elephant,day,day,"Illumination consistent with day (Y=92.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0039.jpg,elephant,day,day,"Illumination consistent with day (Y=108.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0040.jpg,elephant,day,day,"Illumination consistent with day (Y=108.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0045.jpg,elephant,day,day,"Illumination consistent with day (Y=133.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0046.jpg,elephant,day,day,"Illumination consistent with day (Y=133.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0067.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=43.7, ch_diff=4.86).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0068.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=39.1, ch_diff=3.93).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0074.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=38.5, ch_diff=3.43).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0082.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=34.9, ch_diff=9.13).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0084.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=43.4, ch_diff=12.46).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0085.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=38.6, ch_diff=11.12).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0088.jpg,elephant,day,day,"Illumination consistent with day (Y=139.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0090.jpg,elephant,day,day,"Illumination consistent with day (Y=132.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0091.jpg,elephant,day,day,"Illumination consistent with day (Y=132.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0092.jpg,elephant,day,day,"Illumination consistent with day (Y=137.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0093.jpg,elephant,day,day,"Illumination consistent with day (Y=138.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0094.jpg,elephant,day,day,"Illumination consistent with day (Y=138.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0096.jpg,elephant,day,day,"Illumination consistent with day (Y=134.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0102.jpg,elephant,day,day,"Illumination consistent with day (Y=132.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0103.jpg,elephant,day,day,"Illumination consistent with day (Y=133.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0114.jpg,elephant,day,day,"Illumination consistent with day (Y=116.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0115.jpg,elephant,day,day,"Illumination consistent with day (Y=115.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0117.jpg,elephant,day,day,"Illumination consistent with day (Y=112.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0118.jpg,elephant,day,day,"Illumination consistent with day (Y=110.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0120.jpg,elephant,day,day,"Illumination consistent with day (Y=127.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0123.jpg,elephant,day,day,"Illumination consistent with day (Y=71.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0126.jpg,elephant,day,day,"Illumination consistent with day (Y=126.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0127.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=43.7, ch_diff=10.79).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0128.jpg,elephant,day,day,"Illumination consistent with day (Y=46.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0129.jpg,elephant,day,day,"Illumination consistent with day (Y=46.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0132.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=34.4, ch_diff=3.75).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0136.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=29.1, ch_diff=4.46).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0137.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=38.2, ch_diff=6.17).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0138.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=31.2, ch_diff=4.37).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0141.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=44.9, ch_diff=9.86).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0156.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=34.1, ch_diff=7.41).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0157.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=31.1, ch_diff=5.45).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0158.jpg,elephant,day,uncertain,"Very dark frame with daytime timestamp (Y=23.4, dark_ratio=0.89).",day_label_but_very_dark,low
+datasets/raw/day/elephant/nkhotakota_ele_day_0159.jpg,elephant,day,uncertain,"Very dark frame with daytime timestamp (Y=27.9, dark_ratio=0.84).",day_label_but_very_dark,low
+datasets/raw/day/elephant/nkhotakota_ele_day_0160.jpg,elephant,day,uncertain,"Very dark frame with daytime timestamp (Y=26.6, dark_ratio=0.84).",day_label_but_very_dark,low
+datasets/raw/day/elephant/nkhotakota_ele_day_0161.jpg,elephant,day,uncertain,"Very dark frame with daytime timestamp (Y=26.6, dark_ratio=0.85).",day_label_but_very_dark,low
+datasets/raw/day/elephant/nkhotakota_ele_day_0162.jpg,elephant,day,uncertain,"Very dark frame with daytime timestamp (Y=23.5, dark_ratio=0.88).",day_label_but_very_dark,low
+datasets/raw/day/elephant/nkhotakota_ele_day_0163.jpg,elephant,day,uncertain,"Very dark frame with daytime timestamp (Y=25.5, dark_ratio=0.86).",day_label_but_very_dark,low
+datasets/raw/day/elephant/nkhotakota_ele_day_0164.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=29.1, ch_diff=6.08).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0166.jpg,elephant,day,day,"Illumination consistent with day (Y=63.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0179.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=39.9, ch_diff=10.86).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0180.jpg,elephant,day,day,"Color foliage under heavy forest canopy shade (Y=30.0, ch_diff=5.9).",day_label_but_very_dark,medium
+datasets/raw/day/elephant/nkhotakota_ele_day_0181.jpg,elephant,day,uncertain,"Very dark frame with daytime timestamp (Y=26.6, dark_ratio=0.82).",day_label_but_very_dark,low
+datasets/raw/day/elephant/nkhotakota_ele_day_0186.jpg,elephant,day,day,"Illumination consistent with day (Y=106.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0187.jpg,elephant,day,day,"Illumination consistent with day (Y=103.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0189.jpg,elephant,day,day,"Illumination consistent with day (Y=89.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0194.jpg,elephant,day,day,"Illumination consistent with day (Y=104.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/elephant/nkhotakota_ele_day_0195.jpg,elephant,day,day,"Illumination consistent with day (Y=103.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0002.jpg,leopard,day,day,"Illumination consistent with day (Y=99.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0003.jpg,leopard,day,day,"Illumination consistent with day (Y=99.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0006.jpg,leopard,day,day,"Illumination consistent with day (Y=125.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0008.jpg,leopard,day,day,"Illumination consistent with day (Y=124.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0010.jpg,leopard,day,day,"Illumination consistent with day (Y=66.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0011.jpg,leopard,day,day,"Illumination consistent with day (Y=66.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0013.jpg,leopard,day,day,"Illumination consistent with day (Y=72.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0014.jpg,leopard,day,day,"Illumination consistent with day (Y=72.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0017.jpg,leopard,day,day,"Illumination consistent with day (Y=113.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0018.jpg,leopard,day,day,"Illumination consistent with day (Y=113.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0019.jpg,leopard,day,day,"Illumination consistent with day (Y=49.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0020.jpg,leopard,day,day,"Illumination consistent with day (Y=48.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0022.jpg,leopard,day,day,"Illumination consistent with day (Y=73.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0023.jpg,leopard,day,day,"Illumination consistent with day (Y=72.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0024.jpg,leopard,day,day,"Illumination consistent with day (Y=71.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0025.jpg,leopard,day,day,"Illumination consistent with day (Y=71.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0026.jpg,leopard,day,day,"Illumination consistent with day (Y=71.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0028.jpg,leopard,day,day,"Illumination consistent with day (Y=75.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0030.jpg,leopard,day,day,"Illumination consistent with day (Y=125.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0031.jpg,leopard,day,day,"Illumination consistent with day (Y=124.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/leopard/nkhotakota_leo_day_0032.jpg,leopard,day,day,"Illumination consistent with day (Y=92.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0001.jpg,tiger,day,day,"Illumination consistent with day (Y=145.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0016.jpg,tiger,day,day,"Illumination consistent with day (Y=151.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0031.jpg,tiger,day,day,"Illumination consistent with day (Y=110.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0033.jpg,tiger,day,day,"Illumination consistent with day (Y=142.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0043.jpg,tiger,day,exclude,"Severely blurred/obscured frame (LaplacianVar=4.4, Y=52.6).",very_low_sharpness_or_blur,high
+datasets/raw/day/tiger/wcs_tiger_day_0045.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=40.0, ch_diff=11.52).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0046.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=36.4, ch_diff=10.46).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0047.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=42.7, ch_diff=10.9).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0063.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=41.2, ch_diff=10.54).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0064.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=36.4, ch_diff=8.02).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0068.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=29.3, ch_diff=8.54).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0069.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=32.0, ch_diff=8.66).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0098.jpg,tiger,day,day,"Illumination consistent with day (Y=123.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0099.jpg,tiger,day,day,"Illumination consistent with day (Y=130.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0101.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=43.2, ch_diff=13.56).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0102.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=126.0, std=72.9); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0103.jpg,tiger,day,day,"Illumination consistent with day (Y=189.1, IR=False). WCS match_level=1 (sequence-propagated species label).",sequence_propagated_label_match_level_1,medium
+datasets/raw/day/tiger/wcs_tiger_day_0104.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=119.6, std=86.2); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0105.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=100.4, std=95.4); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0106.jpg,tiger,day,day,"Illumination consistent with day (Y=65.0, IR=False). WCS match_level=1 (sequence-propagated species label).",sequence_propagated_label_match_level_1,medium
+datasets/raw/day/tiger/wcs_tiger_day_0107.jpg,tiger,day,day,"Illumination consistent with day (Y=79.7, IR=False). WCS match_level=1 (sequence-propagated species label).",sequence_propagated_label_match_level_1,medium
+datasets/raw/day/tiger/wcs_tiger_day_0108.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=112.2, std=83.5); requires human check.",sequence_propagated_label_match_level_4;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0109.jpg,tiger,day,day,"Illumination consistent with day (Y=127.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0111.jpg,tiger,day,day,"Illumination consistent with day (Y=90.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0113.jpg,tiger,day,day,"Illumination consistent with day (Y=96.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0114.jpg,tiger,day,day,"Illumination consistent with day (Y=94.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0115.jpg,tiger,day,day,"Illumination consistent with day (Y=92.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0117.jpg,tiger,day,day,"Illumination consistent with day (Y=110.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0118.jpg,tiger,day,day,"Illumination consistent with day (Y=109.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0119.jpg,tiger,day,day,"Illumination consistent with day (Y=87.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0120.jpg,tiger,day,day,"Illumination consistent with day (Y=87.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0132.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=42.5, ch_diff=11.66).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/tiger/wcs_tiger_day_0135.jpg,tiger,day,day,"Illumination consistent with day (Y=105.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0136.jpg,tiger,day,day,"Illumination consistent with day (Y=104.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0137.jpg,tiger,day,day,"Illumination consistent with day (Y=119.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0138.jpg,tiger,day,day,"Illumination consistent with day (Y=118.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0139.jpg,tiger,day,day,"Illumination consistent with day (Y=120.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0140.jpg,tiger,day,day,"Illumination consistent with day (Y=121.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0141.jpg,tiger,day,day,"Illumination consistent with day (Y=52.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0142.jpg,tiger,day,day,"Illumination consistent with day (Y=52.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0143.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=42.5, ch_diff=20.26).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0144.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=42.4, ch_diff=20.32).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/tiger/wcs_tiger_day_0145.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=42.4, ch_diff=20.26).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/tiger/wcs_tiger_day_0146.jpg,tiger,day,day,"Illumination consistent with day (Y=110.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0147.jpg,tiger,day,day,"Illumination consistent with day (Y=110.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0148.jpg,tiger,day,day,"Illumination consistent with day (Y=109.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0151.jpg,tiger,day,day,"Illumination consistent with day (Y=74.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0152.jpg,tiger,day,day,"Illumination consistent with day (Y=74.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0153.jpg,tiger,day,day,"Illumination consistent with day (Y=76.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0154.jpg,tiger,day,day,"Illumination consistent with day (Y=76.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0155.jpg,tiger,day,day,"Illumination consistent with day (Y=91.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0156.jpg,tiger,day,day,"Illumination consistent with day (Y=91.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0163.jpg,tiger,day,day,"Illumination consistent with day (Y=120.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0165.jpg,tiger,day,day,"Illumination consistent with day (Y=118.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0166.jpg,tiger,day,day,"Illumination consistent with day (Y=118.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0167.jpg,tiger,day,day,"Illumination consistent with day (Y=111.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0168.jpg,tiger,day,day,"Illumination consistent with day (Y=112.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0170.jpg,tiger,day,day,"Illumination consistent with day (Y=182.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0171.jpg,tiger,day,day,"Illumination consistent with day (Y=182.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0172.jpg,tiger,day,day,"Illumination consistent with day (Y=182.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0173.jpg,tiger,day,day,"Illumination consistent with day (Y=182.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0174.jpg,tiger,day,day,"Illumination consistent with day (Y=119.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0175.jpg,tiger,day,day,"Illumination consistent with day (Y=83.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0180.jpg,tiger,day,day,"Illumination consistent with day (Y=108.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/tiger/wcs_tiger_day_0188.jpg,tiger,day,day,"Color foliage under heavy forest canopy shade (Y=31.4, ch_diff=8.69).",day_label_but_very_dark,medium
+datasets/raw/day/tiger/wcs_tiger_day_0189.jpg,tiger,day,day,"Illumination consistent with day (Y=95.3, IR=False). WCS match_level=1 (sequence-propagated species label).",sequence_propagated_label_match_level_1,medium
+datasets/raw/day/tiger/wcs_tiger_day_0190.jpg,tiger,day,day,"Illumination consistent with day (Y=84.5, IR=False). WCS match_level=1 (sequence-propagated species label).",sequence_propagated_label_match_level_1,medium
+datasets/raw/day/tiger/wcs_tiger_day_0191.jpg,tiger,day,day,"Illumination consistent with day (Y=93.1, IR=False). WCS match_level=1 (sequence-propagated species label).",sequence_propagated_label_match_level_1;near_duplicate_dhash,medium
+datasets/raw/day/tiger/wcs_tiger_day_0192.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=117.2, std=66.5); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0193.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=117.2, std=67.4); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0194.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=118.7, std=74.1); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0195.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=126.3, std=68.2); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0196.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=118.4, std=62.8); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0197.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=125.2, std=82.7); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/tiger/wcs_tiger_day_0198.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=121.7, std=85.5); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/tiger/wcs_tiger_day_0199.jpg,tiger,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=115.9, std=89.2); requires human check.",sequence_propagated_label_match_level_1;day_label_but_monochrome_ir,medium
+datasets/raw/day/wild_boar/c7a2835c-8c29-11eb-8c3c-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=39.9, ch_diff=16.21).",day_label_but_very_dark,medium
+datasets/raw/day/wild_boar/c7d94ae9-8c29-11eb-bfc7-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=39.6, ch_diff=25.27).",day_label_but_very_dark,medium
+datasets/raw/day/wild_boar/c7d94af5-8c29-11eb-8c29-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=38.1, ch_diff=23.46).",day_label_but_very_dark,medium
+datasets/raw/day/wild_boar/c7d94af8-8c29-11eb-914e-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=37.6, ch_diff=23.06).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b10-8c29-11eb-b4f3-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=198.1, std=22.7).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7d94b16-8c29-11eb-b400-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=133.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7d94b1c-8c29-11eb-9517-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=154.7, std=28.9); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/wild_boar/c7d94b1f-8c29-11eb-9808-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=154.7, std=28.9); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/wild_boar/c7d94b22-8c29-11eb-916c-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=146.2, std=30.0); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b25-8c29-11eb-be39-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=135.4, std=31.7); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b28-8c29-11eb-9c48-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=134.2, std=31.8); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b2b-8c29-11eb-bf4d-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=133.8, std=31.7); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b2e-8c29-11eb-87fc-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=135.9, std=31.5); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b31-8c29-11eb-ba23-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=143.3, std=30.3); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b34-8c29-11eb-8238-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=149.4, std=28.5); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b37-8c29-11eb-a85e-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=154.2, std=28.1); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b3a-8c29-11eb-9e3d-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=152.1, std=28.5); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b3d-8c29-11eb-8e84-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=156.9, std=27.6); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b40-8c29-11eb-8619-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=158.9, std=27.2); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b43-8c29-11eb-aab4-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=149.4, std=29.0); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b46-8c29-11eb-bd7b-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=157.7, std=27.9); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b49-8c29-11eb-97f4-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=41.3, ch_diff=26.02).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b4a-8c29-11eb-b97d-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=40.3, ch_diff=24.81).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b4d-8c29-11eb-b256-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=41.3, ch_diff=24.6).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7d94b50-8c29-11eb-8986-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=42.1, ch_diff=25.85).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7e537a3-8c29-11eb-866b-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=172.2, std=35.5); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/wild_boar/c7e537a6-8c29-11eb-ae99-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=33.4, ch_diff=10.91).",day_label_but_very_dark,medium
+datasets/raw/day/wild_boar/c7e79ac8-8c29-11eb-aee7-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=218.2, std=13.9).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7e79ace-8c29-11eb-b26e-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=238.4, std=11.8).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7e79ad1-8c29-11eb-86f2-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=233.9, std=12.4).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7e79af2-8c29-11eb-ace2-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=217.4, std=13.3).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7e9ff60-8c29-11eb-b7e5-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=218.8, std=21.0).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7e9ff6c-8c29-11eb-8179-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=36.8, ch_diff=21.42).",day_label_but_very_dark,medium
+datasets/raw/day/wild_boar/c7e9ff6f-8c29-11eb-a4dc-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=35.3, ch_diff=20.33).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7eec1e2-8c29-11eb-b5cc-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=229.4, std=14.7).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7eec285-8c29-11eb-98ba-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=229.6, std=17.7).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7eec29a-8c29-11eb-af14-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=194.5, std=26.0).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f12273-8c29-11eb-9f9d-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=130.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12279-8c29-11eb-ba72-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=117.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1227c-8c29-11eb-8aef-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=112.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f122ac-8c29-11eb-a0aa-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=177.9, std=23.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f122b8-8c29-11eb-9d7b-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=224.4, std=15.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f122cd-8c29-11eb-97e0-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=218.6, std=17.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12303-8c29-11eb-8c4b-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=231.1, std=15.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12315-8c29-11eb-b841-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=225.7, std=16.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12318-8c29-11eb-8956-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=214.1, std=19.5).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1231b-8c29-11eb-8977-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=216.5, std=19.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1232d-8c29-11eb-b494-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=224.8, std=17.3).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f12342-8c29-11eb-a5e3-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=238.3, std=13.7).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1235d-8c29-11eb-a9d1-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=59.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1236c-8c29-11eb-b265-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=60.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1238a-8c29-11eb-a5b6-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=64.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1238d-8c29-11eb-9860-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=64.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12393-8c29-11eb-ab0c-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=59.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f123ab-8c29-11eb-9e89-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=60.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f123ae-8c29-11eb-8a02-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=60.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f123b1-8c29-11eb-85a3-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=233.9, std=15.2).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f123d5-8c29-11eb-a2be-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=172.3, std=27.5).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f123f6-8c29-11eb-a066-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=176.9, std=25.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f123ff-8c29-11eb-9417-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=183.4, std=24.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12435-8c29-11eb-8ffe-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=80.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1244a-8c29-11eb-bfbc-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=87.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1245c-8c29-11eb-99c8-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=87.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12489-8c29-11eb-b5b1-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=87.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12495-8c29-11eb-b9de-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=105.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1249b-8c29-11eb-aea2-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=83.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1249e-8c29-11eb-9440-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=79.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f124b0-8c29-11eb-8156-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=86.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f124c8-8c29-11eb-aabe-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=81.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f124e3-8c29-11eb-ac8a-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=180.4, std=24.9).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1250d-8c29-11eb-8852-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=87.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12510-8c29-11eb-b286-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=201.3, std=22.8).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12522-8c29-11eb-afa5-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=204.5, std=21.2).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f12534-8c29-11eb-a2ee-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=222.6, std=17.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12540-8c29-11eb-bf8d-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=210.7, std=19.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12543-8c29-11eb-ad9b-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=155.5, std=30.8); requires human check.",day_label_but_monochrome_ir,medium
+datasets/raw/day/wild_boar/c7f12564-8c29-11eb-a284-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=161.8, std=28.8); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f12567-8c29-11eb-b3ee-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=156.8, std=29.6); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f1256a-8c29-11eb-ad4f-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=199.1, std=22.4).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12585-8c29-11eb-b4cc-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=181.7, std=22.0).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f12597-8c29-11eb-aa77-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=129.8, std=32.2); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f1259a-8c29-11eb-a36e-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=141.5, std=29.4); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125a9-8c29-11eb-a51d-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=136.1, std=30.1); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125b2-8c29-11eb-b6ef-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=155.2, std=27.6); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125b5-8c29-11eb-8b68-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=175.7, std=23.1).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f125b8-8c29-11eb-994e-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=140.1, std=28.9); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125ca-8c29-11eb-917f-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=122.4, std=32.3); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125cd-8c29-11eb-8a33-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=122.7, std=32.2); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125d0-8c29-11eb-9229-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=129.7, std=30.9); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125df-8c29-11eb-a79a-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=154.7, std=25.7); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125e5-8c29-11eb-a107-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=143.1, std=28.3); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125eb-8c29-11eb-b349-000d3a74c7de.jpg,wild_boar,day,uncertain,"Monochrome/IR capture with daytime timestamp (Y=134.4, std=30.0); requires human check.",day_label_but_monochrome_ir;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f125f7-8c29-11eb-9884-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=207.1, std=27.0).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f12630-8c29-11eb-b484-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=219.2, std=17.9).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f1263f-8c29-11eb-a2b2-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=222.4, std=16.2).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12651-8c29-11eb-9e8f-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=49.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12666-8c29-11eb-847b-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=46.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f12669-8c29-11eb-934e-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=39.2, ch_diff=12.65).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f1266c-8c29-11eb-aa6a-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=225.1, std=15.6).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f384d6-8c29-11eb-a6ad-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=223.2, std=15.5).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f384d9-8c29-11eb-892b-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=223.7, std=15.3).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f384dc-8c29-11eb-ba8e-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=39.8, ch_diff=12.71).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7f384eb-8c29-11eb-a243-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=49.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f384ee-8c29-11eb-8d66-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=49.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f5e5b3-8c29-11eb-b00b-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=205.2, std=29.2).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f5e5d5-8c29-11eb-956a-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=231.2, std=24.2).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f5e5e1-8c29-11eb-ab87-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=170.6, std=35.0).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f5e945-8c29-11eb-9dd5-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=176.1, std=30.0).",day_label_but_monochrome_ir;near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f5e960-8c29-11eb-a042-000d3a74c7de.jpg,wild_boar,day,exclude,"Washed-out foggy/overexposed monochrome IR during day hours (Y=210.0, std=25.4).",day_label_but_monochrome_ir,high
+datasets/raw/day/wild_boar/c7f8479e-8c29-11eb-bd13-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=104.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847a1-8c29-11eb-b41e-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=109.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847a4-8c29-11eb-a2b1-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=109.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847ad-8c29-11eb-9944-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=101.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847b6-8c29-11eb-9a90-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=103.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847b9-8c29-11eb-8485-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=105.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847c8-8c29-11eb-9eba-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=112.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847e3-8c29-11eb-bf8d-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=111.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847e9-8c29-11eb-abf1-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=111.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847ec-8c29-11eb-92a2-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=110.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847ef-8c29-11eb-967d-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=105.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847f8-8c29-11eb-a194-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=83.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f847fb-8c29-11eb-a034-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=83.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f8481c-8c29-11eb-a897-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=84.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f84828-8c29-11eb-990d-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=127.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f8482e-8c29-11eb-be23-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=108.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f84831-8c29-11eb-830a-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=109.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f84837-8c29-11eb-982d-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=108.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f8483a-8c29-11eb-b039-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=114.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f84843-8c29-11eb-a35d-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=102.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f84879-8c29-11eb-b9ea-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=105.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f8487a-8c29-11eb-be17-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=111.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f8487e-8c29-11eb-8978-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=75.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f84887-8c29-11eb-a43b-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=88.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f8488a-8c29-11eb-9902-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=117.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7f8489a-8c29-11eb-9089-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=74.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7fd0d73-8c29-11eb-8ce8-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=50.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7fd0d7c-8c29-11eb-91b7-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=51.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7fd0dd0-8c29-11eb-b8ce-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=53.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7fd0ddf-8c29-11eb-b9c0-000d3a74c7de.jpg,wild_boar,day,day,"Color foliage under heavy forest canopy shade (Y=41.7, ch_diff=23.32).",day_label_but_very_dark;near_duplicate_dhash,medium
+datasets/raw/day/wild_boar/c7fd0df1-8c29-11eb-aed8-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=53.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/day/wild_boar/c7fd0e18-8c29-11eb-b8d2-000d3a74c7de.jpg,wild_boar,day,day,"Illumination consistent with day (Y=52.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7d949a7-8c29-11eb-a131-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=83.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7d949b9-8c29-11eb-9754-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=57.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7d949bc-8c29-11eb-acaa-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=58.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e5375e-8c29-11eb-b827-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=182.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e53767-8c29-11eb-aa6c-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=183.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e5376a-8c29-11eb-a691-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=54.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e53773-8c29-11eb-9999-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=69.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e7998c-8c29-11eb-9cb4-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=57.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e79a2c-8c29-11eb-8d72-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=127.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e79a2f-8c29-11eb-b06d-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=135.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e79a32-8c29-11eb-bbb5-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=137.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7e79a38-8c29-11eb-a654-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=135.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e6d3-8c29-11eb-ae14-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=96.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e6f1-8c29-11eb-b4d1-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=99.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e6f4-8c29-11eb-8820-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=99.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e6fa-8c29-11eb-80c5-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=131.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e703-8c29-11eb-bb90-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=134.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e85c-8c29-11eb-9f6f-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=98.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e862-8c29-11eb-981a-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=99.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e880-8c29-11eb-bd80-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=71.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e8f9-8c29-11eb-97fc-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=147.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e8fc-8c29-11eb-9e93-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=157.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e902-8c29-11eb-ba90-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=158.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f5e921-8c29-11eb-b18a-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=90.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7f84c28-8c29-11eb-98a9-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=123.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faaa22-8c29-11eb-b38e-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=94.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faaa25-8c29-11eb-9940-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=95.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faaa40-8c29-11eb-8e4a-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=70.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faaa46-8c29-11eb-a127-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=66.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faabae-8c29-11eb-af3e-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=69.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faabb4-8c29-11eb-bec4-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=60.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faabba-8c29-11eb-b851-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=78.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faabc0-8c29-11eb-a78a-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=70.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faabc9-8c29-11eb-b0ed-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=111.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faac7a-8c29-11eb-9a27-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=65.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faac7d-8c29-11eb-9fcc-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=67.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faac80-8c29-11eb-ac89-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=67.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faac9e-8c29-11eb-b9cc-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=98.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faacd4-8c29-11eb-9734-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=103.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faace0-8c29-11eb-aae7-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=120.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faacfe-8c29-11eb-948e-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=125.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad01-8c29-11eb-bc28-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=124.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad07-8c29-11eb-bef1-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=124.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad34-8c29-11eb-b28c-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=126.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad3d-8c29-11eb-a942-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=128.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad43-8c29-11eb-9dbb-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=128.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad46-8c29-11eb-b451-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=127.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad49-8c29-11eb-89b2-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=125.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad4c-8c29-11eb-b5da-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=124.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faad97-8c29-11eb-b7e1-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=155.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faadaf-8c29-11eb-a714-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=134.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faadb5-8c29-11eb-a2cc-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=150.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faadc1-8c29-11eb-a776-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=140.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7faadc4-8c29-11eb-b4b7-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=136.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0c80-8c29-11eb-af16-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=90.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0c89-8c29-11eb-bc80-000d3a74c7de.jpg,deer,night,exclude,"Severe overexposure/whiteout (63.6% pixels >240, Y=234.1).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0c8f-8c29-11eb-8213-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=74.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0ca1-8c29-11eb-a3f4-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=64.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cad-8c29-11eb-be3a-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=61.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cb3-8c29-11eb-bd04-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=66.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cbf-8c29-11eb-ac43-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=59.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cc8-8c29-11eb-a944-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=56.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0ccb-8c29-11eb-a372-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=59.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cd4-8c29-11eb-8f51-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=75.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cd7-8c29-11eb-a25e-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=64.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cda-8c29-11eb-8a8e-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=67.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cdd-8c29-11eb-a7db-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=73.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0ce9-8c29-11eb-81fd-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=65.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cef-8c29-11eb-a90b-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=63.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7fd0cfb-8c29-11eb-8afa-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=121.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c7ff729e-8c29-11eb-abf8-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=174.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c801d371-8c29-11eb-9a41-000d3a74c7de.jpg,deer,night,exclude,"Severe overexposure/whiteout (61.9% pixels >240, Y=234.8).",near_duplicate_dhash,high
+datasets/raw/night/deer/c8043b0d-8c29-11eb-8dc3-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=175.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c8043ccc-8c29-11eb-9164-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=180.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c8043d0e-8c29-11eb-a310-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=167.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c8069d36-8c29-11eb-9081-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=185.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c819abd2-8c29-11eb-9310-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=173.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c819ac97-8c29-11eb-af36-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=219.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81c1005-8c29-11eb-984c-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=140.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81c1011-8c29-11eb-bb89-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=141.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81c101d-8c29-11eb-acdf-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=142.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81c1056-8c29-11eb-a242-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=133.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81c10bd-8c29-11eb-87da-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=138.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81c114a-8c29-11eb-960b-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=149.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81c115f-8c29-11eb-969e-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=150.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e7174-8c29-11eb-b53a-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=160.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e7177-8c29-11eb-90d0-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=164.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e722a-8c29-11eb-a611-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=114.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e722d-8c29-11eb-a304-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=175.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e7236-8c29-11eb-b64b-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=108.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e723c-8c29-11eb-9815-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=161.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e7248-8c29-11eb-a9bd-000d3a74c7de.jpg,deer,night,exclude,"Severe overexposure/whiteout (96.7% pixels >240, Y=251.8).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e725d-8c29-11eb-831b-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=143.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e7281-8c29-11eb-947d-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=147.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e729c-8c29-11eb-a25b-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=136.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e73e2-8c29-11eb-b6b3-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=148.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e73e8-8c29-11eb-a471-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=133.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e73f1-8c29-11eb-b6e7-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=132.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e73f4-8c29-11eb-92b0-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=129.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e73f7-8c29-11eb-97d6-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=131.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e7424-8c29-11eb-b063-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=121.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e749f-8c29-11eb-80ac-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=114.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e74a2-8c29-11eb-ba7a-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=136.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e74a5-8c29-11eb-9ebf-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=103.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e74ab-8c29-11eb-b45d-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=88.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e74c9-8c29-11eb-8677-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=113.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c81e74cc-8c29-11eb-9dea-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=157.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c820d387-8c29-11eb-8f6b-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=158.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c820d38d-8c29-11eb-958c-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=162.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c820d396-8c29-11eb-a0e6-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=160.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a1f0-8c29-11eb-aeb0-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=47.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a1f3-8c29-11eb-b003-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=47.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a202-8c29-11eb-a2d8-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=37.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a208-8c29-11eb-a943-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=46.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a20b-8c29-11eb-8334-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=51.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a20e-8c29-11eb-bc32-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=47.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a214-8c29-11eb-8391-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=47.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a217-8c29-11eb-a4f5-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=47.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c825a21a-8c29-11eb-bc27-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=47.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c8280289-8c29-11eb-a106-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=70.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c828028c-8c29-11eb-ba3d-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=111.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c828028f-8c29-11eb-950f-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=44.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c8280292-8c29-11eb-b0c7-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=41.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c828029e-8c29-11eb-867d-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=44.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82802a4-8c29-11eb-afc3-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=46.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82802ad-8c29-11eb-81d7-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=50.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82802b0-8c29-11eb-8d96-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=50.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82802b3-8c29-11eb-941b-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=78.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82802b6-8c29-11eb-9cbf-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=45.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82804ae-8c29-11eb-8491-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=78.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82804b4-8c29-11eb-a9ad-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=59.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c828059e-8c29-11eb-87d3-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=147.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82a6407-8c29-11eb-a32d-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=129.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82a642b-8c29-11eb-a015-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=124.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82a6437-8c29-11eb-8fc0-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=76.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82a6440-8c29-11eb-ba16-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=124.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82a645e-8c29-11eb-80d9-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=111.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82cc62f-8c29-11eb-a2ec-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=92.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/deer/c82cc6ec-8c29-11eb-8aed-000d3a74c7de.jpg,deer,night,night,"Illumination consistent with night (Y=86.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0003.jpg,elephant,night,night,"Illumination consistent with night (Y=82.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0004.jpg,elephant,night,night,"Illumination consistent with night (Y=83.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0005.jpg,elephant,night,night,"Illumination consistent with night (Y=80.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0006.jpg,elephant,night,night,"Illumination consistent with night (Y=79.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0007.jpg,elephant,night,night,"Illumination consistent with night (Y=82.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0008.jpg,elephant,night,night,"Illumination consistent with night (Y=84.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0011.jpg,elephant,night,night,"Illumination consistent with night (Y=129.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0013.jpg,elephant,night,night,"Illumination consistent with night (Y=90.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0014.jpg,elephant,night,night,"Illumination consistent with night (Y=92.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0015.jpg,elephant,night,night,"Illumination consistent with night (Y=87.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0025.jpg,elephant,night,night,"Illumination consistent with night (Y=87.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0027.jpg,elephant,night,night,"Illumination consistent with night (Y=84.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0028.jpg,elephant,night,night,"Illumination consistent with night (Y=85.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0037.jpg,elephant,night,night,"Illumination consistent with night (Y=83.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0038.jpg,elephant,night,night,"Illumination consistent with night (Y=81.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0039.jpg,elephant,night,night,"Illumination consistent with night (Y=83.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0054.jpg,elephant,night,night,"Illumination consistent with night (Y=85.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0056.jpg,elephant,night,night,"Illumination consistent with night (Y=86.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0057.jpg,elephant,night,night,"Illumination consistent with night (Y=87.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0058.jpg,elephant,night,night,"Illumination consistent with night (Y=87.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0063.jpg,elephant,night,night,"Illumination consistent with night (Y=61.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0068.jpg,elephant,night,night,"Illumination consistent with night (Y=51.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0069.jpg,elephant,night,night,"Illumination consistent with night (Y=52.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0076.jpg,elephant,night,night,"Illumination consistent with night (Y=89.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0083.jpg,elephant,night,night,"Illumination consistent with night (Y=75.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0093.jpg,elephant,night,night,"Illumination consistent with night (Y=85.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0094.jpg,elephant,night,night,"Illumination consistent with night (Y=87.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0095.jpg,elephant,night,night,"Illumination consistent with night (Y=89.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0097.jpg,elephant,night,night,"Illumination consistent with night (Y=87.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0098.jpg,elephant,night,night,"Illumination consistent with night (Y=87.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0099.jpg,elephant,night,night,"Illumination consistent with night (Y=82.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0100.jpg,elephant,night,night,"Illumination consistent with night (Y=82.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0104.jpg,elephant,night,night,"Illumination consistent with night (Y=85.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0105.jpg,elephant,night,night,"Illumination consistent with night (Y=90.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0109.jpg,elephant,night,night,"Illumination consistent with night (Y=83.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0111.jpg,elephant,night,night,"Illumination consistent with night (Y=83.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0117.jpg,elephant,night,night,"Illumination consistent with night (Y=74.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0118.jpg,elephant,night,night,"Illumination consistent with night (Y=75.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0120.jpg,elephant,night,night,"Illumination consistent with night (Y=84.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0121.jpg,elephant,night,night,"Illumination consistent with night (Y=85.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0125.jpg,elephant,night,night,"Illumination consistent with night (Y=42.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0126.jpg,elephant,night,night,"Illumination consistent with night (Y=42.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0127.jpg,elephant,night,night,"Illumination consistent with night (Y=42.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0128.jpg,elephant,night,night,"Illumination consistent with night (Y=41.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0131.jpg,elephant,night,night,"Illumination consistent with night (Y=42.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0135.jpg,elephant,night,night,"Illumination consistent with night (Y=55.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0144.jpg,elephant,night,night,"Illumination consistent with night (Y=48.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0145.jpg,elephant,night,night,"Illumination consistent with night (Y=61.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0146.jpg,elephant,night,night,"Illumination consistent with night (Y=61.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0147.jpg,elephant,night,night,"Illumination consistent with night (Y=61.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0148.jpg,elephant,night,night,"Illumination consistent with night (Y=61.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0149.jpg,elephant,night,night,"Illumination consistent with night (Y=61.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0150.jpg,elephant,night,night,"Illumination consistent with night (Y=60.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0151.jpg,elephant,night,night,"Illumination consistent with night (Y=60.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0152.jpg,elephant,night,night,"Illumination consistent with night (Y=59.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0153.jpg,elephant,night,night,"Illumination consistent with night (Y=60.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0154.jpg,elephant,night,night,"Illumination consistent with night (Y=60.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0155.jpg,elephant,night,night,"Illumination consistent with night (Y=60.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0160.jpg,elephant,night,night,"Illumination consistent with night (Y=62.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0162.jpg,elephant,night,night,"Illumination consistent with night (Y=50.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0163.jpg,elephant,night,night,"Illumination consistent with night (Y=62.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0164.jpg,elephant,night,night,"Illumination consistent with night (Y=62.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0165.jpg,elephant,night,night,"Illumination consistent with night (Y=61.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0166.jpg,elephant,night,night,"Illumination consistent with night (Y=60.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0167.jpg,elephant,night,night,"Illumination consistent with night (Y=59.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0168.jpg,elephant,night,night,"Illumination consistent with night (Y=58.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0173.jpg,elephant,night,night,"Illumination consistent with night (Y=57.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0174.jpg,elephant,night,night,"Illumination consistent with night (Y=57.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0183.jpg,elephant,night,night,"Illumination consistent with night (Y=68.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0184.jpg,elephant,night,night,"Illumination consistent with night (Y=57.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0187.jpg,elephant,night,night,"Illumination consistent with night (Y=52.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0188.jpg,elephant,night,night,"Illumination consistent with night (Y=52.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0189.jpg,elephant,night,night,"Illumination consistent with night (Y=67.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0190.jpg,elephant,night,night,"Illumination consistent with night (Y=56.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0191.jpg,elephant,night,night,"Illumination consistent with night (Y=56.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0192.jpg,elephant,night,night,"Illumination consistent with night (Y=71.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0195.jpg,elephant,night,night,"Illumination consistent with night (Y=56.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0196.jpg,elephant,night,night,"Illumination consistent with night (Y=56.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0197.jpg,elephant,night,night,"Illumination consistent with night (Y=56.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0198.jpg,elephant,night,night,"Illumination consistent with night (Y=68.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/elephant/nkhotakota_ele_night_0199.jpg,elephant,night,night,"Illumination consistent with night (Y=56.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0003.jpg,leopard,night,night,"Illumination consistent with night (Y=56.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0004.jpg,leopard,night,night,"Illumination consistent with night (Y=56.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0013.jpg,leopard,night,night,"Illumination consistent with night (Y=40.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0014.jpg,leopard,night,night,"Illumination consistent with night (Y=40.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0015.jpg,leopard,night,night,"Illumination consistent with night (Y=40.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0016.jpg,leopard,night,night,"Illumination consistent with night (Y=40.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0017.jpg,leopard,night,night,"Illumination consistent with night (Y=40.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0018.jpg,leopard,night,night,"Illumination consistent with night (Y=40.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0019.jpg,leopard,night,night,"Illumination consistent with night (Y=40.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0020.jpg,leopard,night,night,"Illumination consistent with night (Y=40.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0022.jpg,leopard,night,night,"Illumination consistent with night (Y=72.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0023.jpg,leopard,night,night,"Illumination consistent with night (Y=73.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0027.jpg,leopard,night,night,"Illumination consistent with night (Y=78.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0029.jpg,leopard,night,night,"Illumination consistent with night (Y=84.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0030.jpg,leopard,night,night,"Illumination consistent with night (Y=43.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0032.jpg,leopard,night,night,"Illumination consistent with night (Y=84.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0033.jpg,leopard,night,night,"Illumination consistent with night (Y=86.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0035.jpg,leopard,night,night,"Illumination consistent with night (Y=84.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0036.jpg,leopard,night,night,"Illumination consistent with night (Y=84.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0037.jpg,leopard,night,night,"Illumination consistent with night (Y=84.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0038.jpg,leopard,night,night,"Illumination consistent with night (Y=86.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0039.jpg,leopard,night,night,"Illumination consistent with night (Y=87.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0040.jpg,leopard,night,night,"Illumination consistent with night (Y=84.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0041.jpg,leopard,night,night,"Illumination consistent with night (Y=85.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0042.jpg,leopard,night,night,"Illumination consistent with night (Y=85.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0043.jpg,leopard,night,night,"Illumination consistent with night (Y=87.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0044.jpg,leopard,night,night,"Illumination consistent with night (Y=88.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0045.jpg,leopard,night,night,"Illumination consistent with night (Y=89.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0046.jpg,leopard,night,night,"Illumination consistent with night (Y=80.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0047.jpg,leopard,night,night,"Illumination consistent with night (Y=81.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0048.jpg,leopard,night,night,"Illumination consistent with night (Y=81.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0049.jpg,leopard,night,night,"Illumination consistent with night (Y=83.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0050.jpg,leopard,night,night,"Illumination consistent with night (Y=83.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0051.jpg,leopard,night,night,"Illumination consistent with night (Y=84.0, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0052.jpg,leopard,night,night,"Illumination consistent with night (Y=82.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0053.jpg,leopard,night,night,"Illumination consistent with night (Y=84.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0054.jpg,leopard,night,night,"Illumination consistent with night (Y=84.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0055.jpg,leopard,night,night,"Illumination consistent with night (Y=79.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0056.jpg,leopard,night,night,"Illumination consistent with night (Y=80.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0057.jpg,leopard,night,night,"Illumination consistent with night (Y=80.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0058.jpg,leopard,night,night,"Illumination consistent with night (Y=80.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0059.jpg,leopard,night,night,"Illumination consistent with night (Y=81.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0060.jpg,leopard,night,night,"Illumination consistent with night (Y=81.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0061.jpg,leopard,night,night,"Illumination consistent with night (Y=82.8, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0062.jpg,leopard,night,night,"Illumination consistent with night (Y=83.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0063.jpg,leopard,night,night,"Illumination consistent with night (Y=88.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0064.jpg,leopard,night,night,"Illumination consistent with night (Y=68.1, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0065.jpg,leopard,night,night,"Illumination consistent with night (Y=68.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0066.jpg,leopard,night,night,"Illumination consistent with night (Y=137.9, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0070.jpg,leopard,night,night,"Illumination consistent with night (Y=69.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0071.jpg,leopard,night,night,"Illumination consistent with night (Y=69.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0072.jpg,leopard,night,night,"Illumination consistent with night (Y=73.2, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0073.jpg,leopard,night,night,"Illumination consistent with night (Y=72.6, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0074.jpg,leopard,night,night,"Illumination consistent with night (Y=230.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/leopard/nkhotakota_leo_night_0075.jpg,leopard,night,night,"Illumination consistent with night (Y=79.7, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0000.jpg,tiger,night,exclude,"Severely blurred/obscured frame (LaplacianVar=19.3, Y=178.8).",very_low_sharpness_or_blur;night_label_but_bright_color,high
+datasets/raw/night/tiger/wcs_tiger_night_0011.jpg,tiger,night,night,"Illumination consistent with night (Y=124.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0026.jpg,tiger,night,night,"Illumination consistent with night (Y=61.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0027.jpg,tiger,night,night,"Illumination consistent with night (Y=19.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0035.jpg,tiger,night,uncertain,"Bright color frame with nighttime timestamp (Y=182.5, green_dom=-5.0); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/tiger/wcs_tiger_night_0038.jpg,tiger,night,night,"Illumination consistent with night (Y=119.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0040.jpg,tiger,night,night,"Illumination consistent with night (Y=56.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0041.jpg,tiger,night,night,"Illumination consistent with night (Y=56.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0042.jpg,tiger,night,night,"Illumination consistent with night (Y=124.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0043.jpg,tiger,night,night,"Illumination consistent with night (Y=124.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0044.jpg,tiger,night,night,"Illumination consistent with night (Y=116.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/tiger/wcs_tiger_night_0046.jpg,tiger,night,night,"Flash-illuminated night capture with IR-cut/flash tint (Y=154.6, purple_tint=10.4).",night_label_but_bright_color,medium
+datasets/raw/night/wild_boar/c8069db7-8c29-11eb-82a2-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=174.3, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8069dba-8c29-11eb-9c55-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=174.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8069dc3-8c29-11eb-9d81-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=173.5, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8069fe5-8c29-11eb-be15-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=172.4, IR=True).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c85a07fe-8c29-11eb-a898-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=134.4, green_dom=-4.9); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c85a0804-8c29-11eb-ae0b-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=20.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c85a0806-8c29-11eb-8b8a-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=81.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c85a0808-8c29-11eb-a244-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=89.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c85a0809-8c29-11eb-a14f-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=116.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c85a080c-8c29-11eb-815d-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=120.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8708091-8c29-11eb-9cf2-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=85.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c87dd8b6-8c29-11eb-b9ed-000d3a74c7de.jpg,wild_boar,night,night,"Flash-illuminated night capture with IR-cut/flash tint (Y=149.8, purple_tint=1.2).",night_label_but_bright_color,medium
+datasets/raw/night/wild_boar/c87dd8b7-8c29-11eb-9ca5-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=152.4, green_dom=-1.1); possible clock drift.",night_label_but_bright_color;near_duplicate_dhash,low
+datasets/raw/night/wild_boar/c88299e5-8c29-11eb-a173-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=105.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c88299e6-8c29-11eb-a756-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=110.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c88299f6-8c29-11eb-83c7-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=87.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829a18-8c29-11eb-8abb-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=77.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829a21-8c29-11eb-b16c-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=76.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829a23-8c29-11eb-9d91-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=79.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ab4-8c29-11eb-89ef-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=55.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ab6-8c29-11eb-8ead-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=61.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ab7-8c29-11eb-9d34-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=91.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ab8-8c29-11eb-a923-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ab9-8c29-11eb-9d47-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=102.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829abd-8c29-11eb-8490-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=114.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829abe-8c29-11eb-ab8d-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=110.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829abf-8c29-11eb-a370-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=108.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ac1-8c29-11eb-9bff-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ac2-8c29-11eb-ac65-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=91.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8829ac4-8c29-11eb-9982-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=85.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c895ae45-8c29-11eb-848e-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=141.7, green_dom=-1.1); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c8980b9e-8c29-11eb-9f57-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=209.5, green_dom=-0.9); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c8980ba0-8c29-11eb-b63a-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=212.2, green_dom=-1.7); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c8980ba2-8c29-11eb-855b-000d3a74c7de.jpg,wild_boar,night,exclude,"Severe overexposure/whiteout (58.0% pixels >240, Y=235.5).",night_label_but_bright_color,high
+datasets/raw/night/wild_boar/c8980ba5-8c29-11eb-9e9c-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=212.6, green_dom=-1.9); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c8980ba6-8c29-11eb-8468-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=218.4, green_dom=-2.0); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c8980bae-8c29-11eb-8459-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=217.3, green_dom=-1.3); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c8980bb1-8c29-11eb-9137-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=209.2, green_dom=-1.6); possible clock drift.",night_label_but_bright_color,low
+datasets/raw/night/wild_boar/c8eb848c-8c29-11eb-b634-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=115.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f5066c-8c29-11eb-a436-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=130.6, green_dom=7.0); possible clock drift.",night_label_but_bright_color;near_duplicate_dhash,low
+datasets/raw/night/wild_boar/c8f5066d-8c29-11eb-9e2c-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=106.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f5066e-8c29-11eb-8ab8-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=130.7, green_dom=7.5); possible clock drift.",night_label_but_bright_color;near_duplicate_dhash,low
+datasets/raw/night/wild_boar/c8f50670-8c29-11eb-a7e8-000d3a74c7de.jpg,wild_boar,night,uncertain,"Bright color frame with nighttime timestamp (Y=130.3, green_dom=8.2); possible clock drift.",night_label_but_bright_color;near_duplicate_dhash,low
+datasets/raw/night/wild_boar/c8f50673-8c29-11eb-a744-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=129.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f767fe-8c29-11eb-a46d-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=105.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76801-8c29-11eb-ac49-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=106.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7680b-8c29-11eb-a02f-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=104.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7680c-8c29-11eb-98ad-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=106.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7680d-8c29-11eb-931e-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=105.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7680f-8c29-11eb-aa4e-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=103.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76815-8c29-11eb-84d8-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=95.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76816-8c29-11eb-8d5b-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=96.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76817-8c29-11eb-a23f-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=94.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76835-8c29-11eb-9bb7-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=105.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76837-8c29-11eb-8ae3-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=101.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7683d-8c29-11eb-b04e-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=97.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7683e-8c29-11eb-a6ba-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=98.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7683f-8c29-11eb-82a5-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=98.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76843-8c29-11eb-94bb-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=98.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76846-8c29-11eb-acb9-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=107.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7684b-8c29-11eb-8aef-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=103.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7684c-8c29-11eb-901a-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=110.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7684f-8c29-11eb-8637-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76851-8c29-11eb-a57a-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=107.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76852-8c29-11eb-8e53-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=109.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76853-8c29-11eb-9a12-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=107.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76854-8c29-11eb-9ee3-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=107.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76855-8c29-11eb-a529-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=108.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76857-8c29-11eb-a560-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=98.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7685a-8c29-11eb-a529-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=96.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7685b-8c29-11eb-9c7e-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=97.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76864-8c29-11eb-8ba2-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=105.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76865-8c29-11eb-995c-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=106.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76867-8c29-11eb-85d0-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=102.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76869-8c29-11eb-bed5-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=107.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7686c-8c29-11eb-934d-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=105.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7687f-8c29-11eb-8d10-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=104.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76880-8c29-11eb-ab28-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=99.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76882-8c29-11eb-91c9-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=109.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76887-8c29-11eb-a793-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=98.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7688a-8c29-11eb-b26e-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=96.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7688b-8c29-11eb-8aae-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=95.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7688c-8c29-11eb-a3b3-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=95.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7688e-8c29-11eb-aa60-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76890-8c29-11eb-bcac-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=96.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76891-8c29-11eb-993b-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=103.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76892-8c29-11eb-a66c-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=101.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7689e-8c29-11eb-af0b-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768a0-8c29-11eb-8d35-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=95.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768a1-8c29-11eb-bfef-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=97.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768a3-8c29-11eb-87db-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768b4-8c29-11eb-ba8c-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=97.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768b9-8c29-11eb-8885-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=101.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768bb-8c29-11eb-9a9e-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=94.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768c4-8c29-11eb-ad69-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=101.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768cf-8c29-11eb-9769-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=98.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768d0-8c29-11eb-9d23-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=95.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768d4-8c29-11eb-9833-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=92.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768d7-8c29-11eb-ab1b-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=89.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768d8-8c29-11eb-a65c-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=89.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768d9-8c29-11eb-95d0-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=89.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768da-8c29-11eb-b885-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=90.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768de-8c29-11eb-bd7f-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=90.3, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768e0-8c29-11eb-a496-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=94.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768e1-8c29-11eb-85b4-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=95.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768e3-8c29-11eb-81d2-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=89.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768e9-8c29-11eb-8a24-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=94.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768ea-8c29-11eb-835d-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=96.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768ee-8c29-11eb-ae86-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=92.2, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768f0-8c29-11eb-8f21-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=91.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768f3-8c29-11eb-92d5-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768f4-8c29-11eb-95c5-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=78.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768f6-8c29-11eb-aac6-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=98.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768fa-8c29-11eb-a883-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=91.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f768fc-8c29-11eb-9bff-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=91.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76901-8c29-11eb-baa7-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=97.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76906-8c29-11eb-bf67-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=100.6, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7690a-8c29-11eb-bf99-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=97.7, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7690c-8c29-11eb-a0f6-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=91.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7690f-8c29-11eb-b352-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=81.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76913-8c29-11eb-8e46-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=89.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76917-8c29-11eb-9eb1-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=68.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7691b-8c29-11eb-afe7-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=74.5, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7691e-8c29-11eb-960b-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=80.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76920-8c29-11eb-b6f6-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=81.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76922-8c29-11eb-9dae-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=77.1, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7692d-8c29-11eb-a4ae-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=85.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7692f-8c29-11eb-813b-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=73.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76941-8c29-11eb-99e5-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=93.9, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76943-8c29-11eb-9d6e-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=75.4, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7694b-8c29-11eb-ad78-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=77.0, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f7694f-8c29-11eb-9ba9-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=91.8, IR=False).",near_duplicate_dhash,high
+datasets/raw/night/wild_boar/c8f76950-8c29-11eb-ab82-000d3a74c7de.jpg,wild_boar,night,night,"Illumination consistent with night (Y=90.9, IR=False).",near_duplicate_dhash,high

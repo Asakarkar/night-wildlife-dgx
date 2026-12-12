@@ -1,0 +1,6 @@
+species,swg_categories,eligible_day_images,eligible_night_images,ambiguous_or_missing_time_images,unique_day_sequences,unique_night_sequences,target_per_domain,can_satisfy_day_target,can_satisfy_night_target
+deer,large_antlered_muntjac;red_muntjac;roosevelts_muntjac_group;sambar;unidentified_muntjac,93557,98335,78931,12303,12397,200,True,True
+elephant,,0,0,0,0,0,200,False,False
+tiger,,0,0,0,0,0,200,False,False
+leopard,,0,0,0,0,0,200,False,False
+wild_boar,eurasian_wild_pig,178990,14221,44055,19426,1576,200,True,True

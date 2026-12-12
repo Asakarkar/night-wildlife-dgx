@@ -1,0 +1,66 @@
+{
+  "dataset_info": {
+    "version": "1.0",
+    "description": "Camera trap data from the Wildlife Conservation Society",
+    "date_created": "2019",
+    "contributor": "WCS"
+  },
+  "total_images": 1369991,
+  "total_annotations": 1369991,
+  "total_categories": 676,
+  "specieslist_rows": 676,
+  "corrupt_images": 83,
+  "missing_datetime_images": 0,
+  "duplicate_file_names": 0,
+  "multi_annotation_images": 0,
+  "day_hours_rule": "07:00-16:59 local camera-trap time",
+  "night_hours_rule": "19:00-04:59 local camera-trap time",
+  "timezone_evidence": {
+    "datetime_format": "naive local string (YYYY-MM-DD HH:MM:SS.fff)",
+    "argusianus_argus_idn_lao": {
+      "day_07_16": 2077,
+      "night_19_04": 18
+    },
+    "macaca_nemestrina_idn_lao": {
+      "day_07_16": 3358,
+      "night_19_04": 31
+    },
+    "conclusion": "Diurnal species in Indonesia/Laos align with 07:00-16:59 local wall-clock time."
+  },
+  "tiger_availability": {
+    "species": "tiger",
+    "wcs_categories": [
+      "panthera tigris"
+    ],
+    "total_non_corrupt": 321,
+    "eligible_day_images": 208,
+    "eligible_night_images": 49,
+    "unknown_or_twilight_images": 64,
+    "unique_day_sequences": 109,
+    "unique_night_sequences": 36,
+    "unique_day_locations": 69,
+    "unique_night_locations": 27,
+    "country_counts": {
+      "idn": 302,
+      "lao": 19
+    },
+    "match_level_counts": {
+      "0": 277,
+      "1": 38,
+      "4": 6
+    },
+    "target_per_domain": 200,
+    "can_satisfy_day_target": true,
+    "can_satisfy_night_target": false
+  },
+  "download_plan_counts": {
+    "day": 200,
+    "night": 49
+  },
+  "notes": [
+    "Only 'panthera tigris' (id=154) represents tigers; 'tigrisoma lineatum' and 'tigrisoma mexicanum' are tiger herons.",
+    "match_level indicates label matching confidence (0=exact/primary, 1 and 4=propagated/sequence-level).",
+    "WCS has only 49 eligible night tiger images total, which is below the 200-night target.",
+    "Twilight hours (05:00-06:59, 17:00-18:59) and missing timestamps are classified as 'unknown' and excluded."
+  ]
+}

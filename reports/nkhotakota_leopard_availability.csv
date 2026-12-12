@@ -1,0 +1,2 @@
+species,nkhotakota_categories,total_public_non_corrupt,eligible_day_images,eligible_night_images,unknown_or_twilight_images,unique_day_locations,unique_night_locations,unique_day_bursts,unique_night_bursts,target_per_domain,can_satisfy_day_target,can_satisfy_night_target
+leopard,leopard,125,33,76,16,6,11,17,28,200,False,False

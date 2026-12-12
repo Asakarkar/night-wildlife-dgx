@@ -1,0 +1,65 @@
+{
+  "dataset_info": {
+    "description": "Wild Me Leopard Dataset",
+    "url": "http://www.wildme.org",
+    "version": "1.0",
+    "year": 2022,
+    "contributor": "Wild Me <dev@wildme.org>",
+    "date_created": "2022-04-29 00:18:44.757605",
+    "name": "db",
+    "uuid": "fa6c02c1-3456-408d-b688-7012d425bb46"
+  },
+  "licenses": [
+    {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  ],
+  "archive_url": "https://storage.googleapis.com/public-datasets-lila/wild-me/leopard.coco.tar.gz",
+  "individual_image_urls_available": false,
+  "total_images": 6795,
+  "total_annotations": 6825,
+  "total_categories": 1,
+  "total_parts": 0,
+  "non_null_date_captured": 0,
+  "non_null_gps": 0,
+  "duplicate_file_names": 0,
+  "duplicate_uuids": 0,
+  "multi_annotation_images": 30,
+  "unique_individual_names": 431,
+  "valid_bboxes": 6825,
+  "viewpoint_counts": {
+    "front": 902,
+    "back": 1043,
+    "left": 2283,
+    "right": 2219,
+    "unknown": 178,
+    "down": 200
+  },
+  "availability": {
+    "species": "leopard",
+    "category_name": "leopard",
+    "total_images": 6795,
+    "eligible_day_images": 0,
+    "eligible_night_images": 0,
+    "unknown_illumination_images": 6795,
+    "unique_individuals": 431,
+    "valid_bboxes": 6825,
+    "target_per_domain": 200,
+    "individual_urls_available": false,
+    "can_satisfy_day_target": false,
+    "can_satisfy_night_target": false
+  },
+  "download_plan_counts": {
+    "day": 0,
+    "night": 0
+  },
+  "notes": [
+    "Only leopard.coco.tar.gz (8,564,957,581 bytes) is hosted on GCS; individual image URLs are not available.",
+    "JSON metadata (instances_train2022.json) was extracted selectively from the start of the tar stream without downloading the 8.56 GB archive.",
+    "instances_val2022.json and instances_test2022.json contain 0 images.",
+    "date_captured is None for all 6,795 images; therefore 0 images can be classified as day or night (all 6,795 are unknown).",
+    "Dataset is Wild Me encounter/re-identification photographs (431 unique individual UUIDs, 6,825/6,825 valid bboxes, CC BY-NC-ND 2.0), not timestamped camera-trap images."
+  ]
+}

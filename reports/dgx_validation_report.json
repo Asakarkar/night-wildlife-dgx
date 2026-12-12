@@ -1,0 +1,98 @@
+{
+  "environment": {
+    "os": "Linux-6.8.0-134-generic-x86_64-with-glibc2.39",
+    "python_version": "3.11.18",
+    "pytorch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "cudnn_version": 91900,
+    "gpu_count": 1,
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA B200",
+        "total_vram_gb": 178.36,
+        "multi_processor_count": 148
+      }
+    ],
+    "cpu_count": 224,
+    "disk_total_gb": 16836.86,
+    "disk_free_gb": 11635.69
+  },
+  "transfer_validation": {
+    "dependencies_ok": true,
+    "dependencies": {
+      "torch": true,
+      "cv2": true,
+      "numpy": true,
+      "PIL": true,
+      "yaml": true,
+      "matplotlib": true,
+      "pytest": true
+    },
+    "configs_present": true,
+    "processed_day_images": 654,
+    "processed_night_images": 707,
+    "processed_manifest_present": true,
+    "checkpoints_dir_present": true,
+    "outputs_dir_present": true,
+    "all_passed": true
+  },
+  "config_validation": {
+    "checks": {
+      "architecture_cyclegan": true,
+      "n_blocks_9": true,
+      "image_size_256": true,
+      "batch_size_1": true,
+      "epochs_200": true,
+      "decay_start_100": true,
+      "optimizer_adam": true,
+      "lr_0_0002": true,
+      "beta1_0_5": true,
+      "beta2_0_999": true,
+      "gan_mode_lsgan": true,
+      "cycle_a_10": true,
+      "cycle_b_10": true,
+      "identity_5": true
+    },
+    "all_passed": true
+  },
+  "gpu_validation": {
+    "executed": true,
+    "device_name": "NVIDIA B200",
+    "gradients_valid_all_4_networks": true,
+    "peak_vram_mb": 1556.15,
+    "all_passed": true
+  },
+  "smoke_test": {
+    "executed": true,
+    "batches": 5,
+    "elapsed_sec": 1.921,
+    "sec_per_batch": 0.384,
+    "peak_vram_mb": 2490.17,
+    "checkpoints": [
+      "/home/labuser-AI-2/Aditya/night-wildlife-gan/checkpoints/dgx_smoke_test/cyclegan_epoch_0001.pth"
+    ],
+    "samples": [
+      "/home/labuser-AI-2/Aditya/night-wildlife-gan/outputs/dgx_smoke_test/samples/epoch_0001.png"
+    ],
+    "last_epoch_metrics": {
+      "epoch": 1,
+      "steps": 5,
+      "loss_g_total": 23.759098,
+      "loss_g_a": 2.184904,
+      "loss_g_b": 3.293742,
+      "loss_cycle_a": 6.493698,
+      "loss_cycle_b": 5.811566,
+      "loss_idt_a": 2.789949,
+      "loss_idt_b": 3.185239,
+      "loss_d_a": 4.310616,
+      "loss_d_b": 2.846666,
+      "lr_g": 0.0002,
+      "lr_d": 0.0002,
+      "epoch_duration_sec": 1.123
+    }
+  },
+  "ready_for_full_training": true,
+  "blocking_issues": []
+}

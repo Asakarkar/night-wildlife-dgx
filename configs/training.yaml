@@ -1,0 +1,47 @@
+# Training and runtime configuration for night-wildlife-gan
+device:
+  preferred: "auto" # Options: "auto", "cuda", "cpu" (auto-selects NVIDIA DGX B200 when available)
+  gpu_ids:
+    - 0
+
+seed: 42
+image_size: 256
+batch_size: 1
+
+epochs:
+  total: 200
+  decay_start: 100
+
+optimizer:
+  type: "adam"
+  lr: 0.0002
+  beta1: 0.5
+  beta2: 0.999
+
+gan_mode: "lsgan"
+
+loss_weights:
+  gan: 1.0
+  cycle_a: 10.0
+  cycle_b: 10.0
+  identity: 5.0
+
+pool_size: 50
+
+amp:
+  enabled: false
+
+checkpoints:
+  dir: "checkpoints"
+  save_freq_epochs: 10
+  save_latest_freq_steps: 500
+  resume: false
+  resume_epoch: null
+
+logging:
+  dir: "logs"
+  outputs_dir: "outputs"
+  experiments_dir: "experiments"
+  level: "INFO"
+  log_freq_steps: 50
+  sample_freq_epochs: 1

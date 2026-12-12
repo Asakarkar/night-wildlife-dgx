@@ -1,0 +1,124 @@
+{
+  "dataset_info": {
+    "year": 2021,
+    "version": "1.1",
+    "description": "SWG Camera Traps",
+    "contributor": "Saola Working Group",
+    "date_created": "2021-03-24"
+  },
+  "total_images": 2039657,
+  "total_annotations": 2056006,
+  "total_categories": 120,
+  "public_images": 1858303,
+  "private_images": 181354,
+  "corrupt_images": 1749,
+  "missing_datetime_images": 2,
+  "timezone_offsets": {
+    "+00:00": 2039655,
+    "missing": 2
+  },
+  "duplicate_file_names": 0,
+  "multi_annotation_images": 12390,
+  "unique_sequences": 436617,
+  "day_hours_rule": "07:00-16:59 local camera-trap time",
+  "night_hours_rule": "19:00-04:59 local camera-trap time",
+  "species_availability": [
+    {
+      "species": "deer",
+      "swg_categories": [
+        "large_antlered_muntjac",
+        "red_muntjac",
+        "roosevelts_muntjac_group",
+        "sambar",
+        "unidentified_muntjac"
+      ],
+      "eligible_day_images": 93557,
+      "eligible_night_images": 98335,
+      "ambiguous_or_missing_time_images": 78931,
+      "unique_day_sequences": 12303,
+      "unique_night_sequences": 12397,
+      "target_per_domain": 200,
+      "can_satisfy_day_target": true,
+      "can_satisfy_night_target": true
+    },
+    {
+      "species": "elephant",
+      "swg_categories": [],
+      "eligible_day_images": 0,
+      "eligible_night_images": 0,
+      "ambiguous_or_missing_time_images": 0,
+      "unique_day_sequences": 0,
+      "unique_night_sequences": 0,
+      "target_per_domain": 200,
+      "can_satisfy_day_target": false,
+      "can_satisfy_night_target": false
+    },
+    {
+      "species": "tiger",
+      "swg_categories": [],
+      "eligible_day_images": 0,
+      "eligible_night_images": 0,
+      "ambiguous_or_missing_time_images": 0,
+      "unique_day_sequences": 0,
+      "unique_night_sequences": 0,
+      "target_per_domain": 200,
+      "can_satisfy_day_target": false,
+      "can_satisfy_night_target": false
+    },
+    {
+      "species": "leopard",
+      "swg_categories": [],
+      "eligible_day_images": 0,
+      "eligible_night_images": 0,
+      "ambiguous_or_missing_time_images": 0,
+      "unique_day_sequences": 0,
+      "unique_night_sequences": 0,
+      "target_per_domain": 200,
+      "can_satisfy_day_target": false,
+      "can_satisfy_night_target": false
+    },
+    {
+      "species": "wild_boar",
+      "swg_categories": [
+        "eurasian_wild_pig"
+      ],
+      "eligible_day_images": 178990,
+      "eligible_night_images": 14221,
+      "ambiguous_or_missing_time_images": 44055,
+      "unique_day_sequences": 19426,
+      "unique_night_sequences": 1576,
+      "target_per_domain": 200,
+      "can_satisfy_day_target": true,
+      "can_satisfy_night_target": true
+    }
+  ],
+  "download_plan_counts": {
+    "deer": {
+      "day": 200,
+      "night": 200
+    },
+    "elephant": {
+      "day": 0,
+      "night": 0
+    },
+    "tiger": {
+      "day": 0,
+      "night": 0
+    },
+    "leopard": {
+      "day": 0,
+      "night": 0
+    },
+    "wild_boar": {
+      "day": 200,
+      "night": 200
+    }
+  },
+  "notes": [
+    "SWG 'private/' paths (e.g. private/lao/...) return HTTP 404 on public GCS and are excluded.",
+    "Timestamps carry '+00:00' but diurnal (red_junglefowl) vs nocturnal (masked_palm_civet) activity confirms local wall-clock time.",
+    "Twilight hours (05:00-06:59, 17:00-18:59) and missing timestamps are classified as 'unknown' and excluded.",
+    "Elephant, tiger, and true leopard (Panthera pardus) are not present in SWG Camera Traps 2018-2020.",
+    "SWG 'leopard_cat' (Prionailurus bengalensis) is a distinct species and is not mapped to leopard."
+  ]
+}

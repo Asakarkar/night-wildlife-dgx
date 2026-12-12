@@ -1,0 +1,41 @@
+{
+  "valid": true,
+  "domain_counts": {
+    "day": 833,
+    "night": 725
+  },
+  "species_counts": {
+    "day": {
+      "deer": 200,
+      "elephant": 200,
+      "tiger": 200,
+      "leopard": 33,
+      "wild_boar": 200
+    },
+    "night": {
+      "deer": 200,
+      "elephant": 200,
+      "tiger": 49,
+      "leopard": 76,
+      "wild_boar": 200
+    }
+  },
+  "evaluation_night_count": 0,
+  "corrupted_images": [],
+  "duplicate_report": {
+    "total_files": 1558,
+    "unique_files": 1558,
+    "duplicate_groups": {},
+    "duplicate_count": 0
+  },
+  "metadata_validation": {
+    "valid": true,
+    "total_records": 1558,
+    "invalid_species": [],
+    "invalid_domains": [],
+    "missing_metadata_files": [],
+    "incomplete_records": []
+  },
+  "train_eval_overlap": [],
+  "warnings": []
+}

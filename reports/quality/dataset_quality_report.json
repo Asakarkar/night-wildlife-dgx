@@ -1,0 +1,173 @@
+{
+  "total_images": 1558,
+  "provisional_domain_counts": {
+    "day": 833,
+    "night": 725
+  },
+  "species_distribution": {
+    "deer": {
+      "day": 200,
+      "night": 200
+    },
+    "elephant": {
+      "day": 200,
+      "night": 200
+    },
+    "leopard": {
+      "day": 33,
+      "night": 76
+    },
+    "tiger": {
+      "day": 200,
+      "night": 49
+    },
+    "wild_boar": {
+      "day": 200,
+      "night": 200
+    }
+  },
+  "integrity": {
+    "readable_images": 1558,
+    "corrupted_images": 0,
+    "grayscale_mode_images": 0,
+    "monochrome_or_ir_images": 657,
+    "exact_sha256_duplicates": 0,
+    "near_duplicate_dhash_pairs": 6139,
+    "below_256px_images": 0
+  },
+  "illumination_flags": {
+    "consistent_provisional": 1309,
+    "day_label_but_monochrome_ir": 171,
+    "day_label_but_very_dark": 61,
+    "night_label_but_bright_color": 17
+  },
+  "annotations": {
+    "images_with_bbox": 0,
+    "images_without_bbox": 1558,
+    "sequence_propagated_labels": 18
+  },
+  "concentrated_locations_over_20pct": [
+    {
+      "species": "deer",
+      "domain": "day",
+      "location": "loc_0011",
+      "count": 48,
+      "domain_total": 200,
+      "share_pct": 24.0
+    },
+    {
+      "species": "deer",
+      "domain": "day",
+      "location": "loc_0014",
+      "count": 54,
+      "domain_total": 200,
+      "share_pct": 27.0
+    },
+    {
+      "species": "elephant",
+      "domain": "day",
+      "location": "I07",
+      "count": 73,
+      "domain_total": 200,
+      "share_pct": 36.5
+    },
+    {
+      "species": "leopard",
+      "domain": "day",
+      "location": "M26",
+      "count": 21,
+      "domain_total": 33,
+      "share_pct": 63.64
+    },
+    {
+      "species": "wild_boar",
+      "domain": "day",
+      "location": "loc_0008",
+      "count": 92,
+      "domain_total": 200,
+      "share_pct": 46.0
+    },
+    {
+      "species": "wild_boar",
+      "domain": "day",
+      "location": "loc_0011",
+      "count": 49,
+      "domain_total": 200,
+      "share_pct": 24.5
+    },
+    {
+      "species": "deer",
+      "domain": "night",
+      "location": "loc_0012",
+      "count": 55,
+      "domain_total": 200,
+      "share_pct": 27.5
+    },
+    {
+      "species": "deer",
+      "domain": "night",
+      "location": "loc_0017",
+      "count": 42,
+      "domain_total": 200,
+      "share_pct": 21.0
+    },
+    {
+      "species": "elephant",
+      "domain": "night",
+      "location": "H24",
+      "count": 53,
+      "domain_total": 200,
+      "share_pct": 26.5
+    },
+    {
+      "species": "elephant",
+      "domain": "night",
+      "location": "L24",
+      "count": 58,
+      "domain_total": 200,
+      "share_pct": 29.0
+    },
+    {
+      "species": "leopard",
+      "domain": "night",
+      "location": "M26",
+      "count": 33,
+      "domain_total": 76,
+      "share_pct": 43.42
+    },
+    {
+      "species": "tiger",
+      "domain": "night",
+      "location": "2856",
+      "count": 12,
+      "domain_total": 49,
+      "share_pct": 24.49
+    },
+    {
+      "species": "wild_boar",
+      "domain": "night",
+      "location": "loc_0050",
+      "count": 41,
+      "domain_total": 200,
+      "share_pct": 20.5
+    },
+    {
+      "species": "wild_boar",
+      "domain": "night",
+      "location": "loc_0089",
+      "count": 93,
+      "domain_total": 200,
+      "share_pct": 46.5
+    }
+  ],
+  "manual_review_total": 858,
+  "manual_review_reason_counts": {
+    "near_duplicate_dhash": 738,
+    "day_label_but_monochrome_ir": 171,
+    "day_label_but_very_dark": 61,
+    "very_low_sharpness_or_blur": 2,
+    "sequence_propagated_label_match_level_1": 17,
+    "sequence_propagated_label_match_level_4": 1,
+    "night_label_but_bright_color": 17
+  }
+}

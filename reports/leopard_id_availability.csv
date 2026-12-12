@@ -1,0 +1,2 @@
+species,category_name,total_images,eligible_day_images,eligible_night_images,unknown_illumination_images,unique_individuals,valid_bboxes,target_per_domain,individual_urls_available,can_satisfy_day_target,can_satisfy_night_target
+leopard,leopard,6795,0,0,6795,431,6825,200,False,False,False

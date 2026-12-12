@@ -1,0 +1,77 @@
+{
+  "dataset_info": {
+    "description": "nkhotakota_camera_traps",
+    "version": "2025.06.23"
+  },
+  "total_images": 324635,
+  "total_annotations": 374134,
+  "total_categories": 46,
+  "corrupt_images": 0,
+  "missing_datetime_images": 2001,
+  "duplicate_file_names": 0,
+  "multi_annotation_images": 40991,
+  "unique_locations": 69,
+  "day_hours_rule": "07:00-16:59 local camera-trap time",
+  "night_hours_rule": "19:00-04:59 local camera-trap time",
+  "timezone_evidence": {
+    "datetime_format": "naive local string (YYYY-MM-DD HH:MM:SS)",
+    "yellow_baboon_day_vs_night": {
+      "day_07_16": 54175,
+      "night_19_04": 645
+    },
+    "genet_day_vs_night": {
+      "day_07_16": 9,
+      "night_19_04": 628
+    },
+    "conclusion": "Diurnal/nocturnal activity aligns with local camera-trap wall-clock time."
+  },
+  "elephant_availability": {
+    "species": "elephant",
+    "nkhotakota_categories": [
+      "african_savanna_elephant"
+    ],
+    "total_public_non_corrupt": 10664,
+    "eligible_day_images": 5629,
+    "eligible_night_images": 2878,
+    "unknown_or_twilight_images": 2157,
+    "unique_day_locations": 39,
+    "unique_night_locations": 35,
+    "unique_day_bursts": 3168,
+    "unique_night_bursts": 1865,
+    "target_per_domain": 200,
+    "can_satisfy_day_target": true,
+    "can_satisfy_night_target": true
+  },
+  "leopard_availability": {
+    "species": "leopard",
+    "nkhotakota_categories": [
+      "leopard"
+    ],
+    "total_public_non_corrupt": 125,
+    "eligible_day_images": 33,
+    "eligible_night_images": 76,
+    "unknown_or_twilight_images": 16,
+    "unique_day_locations": 6,
+    "unique_night_locations": 11,
+    "unique_day_bursts": 17,
+    "unique_night_bursts": 28,
+    "target_per_domain": 200,
+    "can_satisfy_day_target": false,
+    "can_satisfy_night_target": false
+  },
+  "download_plan_counts": {
+    "day": 200,
+    "night": 200
+  },
+  "leopard_download_plan_counts": {
+    "day": 33,
+    "night": 76
+  },
+  "notes": [
+    "All 324,635 Nkhotakota image paths are public relative paths under the GCS base URL.",
+    "No 'corrupt' boolean field is present in Nkhotakota metadata; 2,001 images lack datetime.",
+    "Twilight hours (05:00-06:59, 17:00-18:59) and missing timestamps are classified as 'unknown' and excluded.",
+    "Burst frames (e.g. (1), (2), (3)) are grouped by location+stem so the download plan prioritizes distinct events.",
+    "Leopard category 'leopard' (id=20, Panthera pardus) is matched strictly without mapping other felids."
+  ]
+}

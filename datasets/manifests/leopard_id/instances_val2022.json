@@ -1,0 +1,29 @@
+{
+    "info": {
+        "description": "Wild Me Leopard Dataset",
+        "url": "http://www.wildme.org",
+        "version": "1.0",
+        "year": 2022,
+        "contributor": "Wild Me <dev@wildme.org>",
+        "date_created": "2022-04-29 00:18:44.757605",
+        "name": "db",
+        "uuid": "fa6c02c1-3456-408d-b688-7012d425bb46"
+    },
+    "licenses": [
+        {
+            "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+            "id": 3,
+            "name": "Attribution-NonCommercial-NoDerivs License"
+        }
+    ],
+    "categories": [
+        {
+            "id": 0,
+            "name": "leopard",
+            "supercategory": "animal"
+        }
+    ],
+    "images": [],
+    "annotations": [],
+    "parts": []
+}

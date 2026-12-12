@@ -1,0 +1,55 @@
+{
+  "total_images": 1558,
+  "reviewed_images": 858,
+  "recommended_counts": {
+    "day": 654,
+    "night": 707,
+    "exclude": 104,
+    "uncertain": 93
+  },
+  "species_domain_balance": {
+    "deer": {
+      "day": 112,
+      "night": 197,
+      "exclude": 60,
+      "uncertain": 31
+    },
+    "elephant": {
+      "day": 193,
+      "night": 200,
+      "exclude": 0,
+      "uncertain": 7
+    },
+    "leopard": {
+      "day": 33,
+      "night": 76,
+      "exclude": 0,
+      "uncertain": 0
+    },
+    "tiger": {
+      "day": 187,
+      "night": 47,
+      "exclude": 2,
+      "uncertain": 13
+    },
+    "wild_boar": {
+      "day": 129,
+      "night": 187,
+      "exclude": 42,
+      "uncertain": 42
+    }
+  },
+  "near_duplicate_cluster_stats": {
+    "total_clusters": 143,
+    "total_clustered_images": 934,
+    "representative_count": 175,
+    "redundant_same_location_count": 759
+  },
+  "approved_unique_locations": 153,
+  "ready_for_preprocessing": true,
+  "notes": [
+    "No original images were moved, modified, or deleted.",
+    "All excluded and uncertain images are isolated in excluded_images.csv and uncertain_images.csv.",
+    "final_dataset_manifest.csv preserves full provenance and reversible curation_status."
+  ]
+}

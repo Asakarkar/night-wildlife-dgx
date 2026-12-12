@@ -1,0 +1,139 @@
+# Dataset configuration for night-wildlife-gan (Day <-> Night CycleGAN)
+paths:
+  raw_day: "datasets/raw/day"
+  raw_night: "datasets/raw/night"
+  processed: "datasets/processed"
+  synthetic: "datasets/synthetic"
+  combined: "datasets/combined"
+  evaluation_night: "datasets/evaluation/night"
+  manifests: "datasets/manifests"
+
+species:
+  targets:
+    - "deer"
+    - "elephant"
+    - "tiger"
+    - "leopard"
+    - "wild_boar"
+  aliases:
+    deer:
+      - "deer"
+      - "cervidae"
+      - "chital"
+      - "sambar"
+      - "axis axis"
+      - "cervus"
+    elephant:
+      - "elephant"
+      - "elephas maximus"
+      - "loxodonta"
+      - "asian elephant"
+      - "african elephant"
+    tiger:
+      - "tiger"
+      - "panthera tigris"
+      - "bengal tiger"
+    leopard:
+      - "leopard"
+      - "panthera pardus"
+    wild_boar:
+      - "wild_boar"
+      - "wild boar"
+      - "sus scrofa"
+      - "boar"
+
+domains:
+  selected:
+    - "day"
+    - "night"
+  day_keywords:
+    - "day"
+    - "daytime"
+    - "diurnal"
+    - "daylight"
+  night_keywords:
+    - "night"
+    - "nighttime"
+    - "nocturnal"
+    - "infrared"
+    - "ir"
+    - "thermal"
+
+targets:
+  total_images: 2000
+  per_domain: 1000
+  per_species_per_domain: 200
+
+evaluation:
+  split_ratio: 0.1
+  seed: 42
+  strict_separation: true
+
+sources:
+  - name: "local_metadata_manifest"
+    type: "metadata_manifest"
+    enabled: true
+    selective_download: true
+    requires_full_archive: false
+    manifest_path: "reports/swg_download_plan.csv"
+    description: "Approved SWG selective-download manifest (reports/swg_download_plan.csv)."
+
+  - name: "gbif_occurrence_api"
+    type: "gbif_api"
+    enabled: false
+    selective_download: true
+    requires_full_archive: false
+    api_url: "https://api.gbif.org/v1/occurrence/search"
+    description: "GBIF Occurrence Search API returning individual licensed media URLs."
+
+  - name: "inaturalist_api"
+    type: "inaturalist_api"
+    enabled: false
+    selective_download: true
+    requires_full_archive: false
+    api_url: "https://api.inaturalist.org/v1/observations"
+    description: "iNaturalist Observations API returning individual observation photo URLs."
+
+  - name: "lila_bc_archive"
+    type: "archive_only"
+    enabled: false
+    selective_download: false
+    requires_full_archive: true
+    description: "Camera-trap dataset hosted as a complete archive; excluded from selective download."
+
+download:
+  timeout_seconds: 20
+  max_retries: 3
+  backoff_factor: 1.5
+  chunk_size_bytes: 8192
+  user_agent: "night-wildlife-gan-downloader/1.0"
+  resume: true
+  deduplicate: true
+  rate_limit_delay_seconds: 0.2
+  manifest_filename: "download_manifest.json"
+
+image:
+  height: 256
+  width: 256
+  channels: 3
+  min_width: 64
+  min_height: 64
+  extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".bmp"
+    - ".tif"
+    - ".tiff"
+
+loader:
+  num_workers: 4
+  pin_memory: true
+  shuffle: true
+  drop_last: true
+  seed: 42
+
+validation:
+  min_images_per_domain: 0
+  verify_image_headers: true
+  require_metadata: false
