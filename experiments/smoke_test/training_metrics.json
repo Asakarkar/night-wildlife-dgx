@@ -1,0 +1,34 @@
+[
+  {
+    "epoch": 1,
+    "steps": 2,
+    "loss_g_total": 25.8521,
+    "loss_g_a": 2.784237,
+    "loss_g_b": 1.902676,
+    "loss_cycle_a": 6.962564,
+    "loss_cycle_b": 7.295317,
+    "loss_idt_a": 3.490492,
+    "loss_idt_b": 3.416816,
+    "loss_d_a": 3.357895,
+    "loss_d_b": 3.885358,
+    "lr_g": 0.0002,
+    "lr_d": 0.0002,
+    "epoch_duration_sec": 20.149
+  },
+  {
+    "epoch": 2,
+    "steps": 1,
+    "loss_g_total": 17.299311,
+    "loss_g_a": 1.314197,
+    "loss_g_b": 1.623744,
+    "loss_cycle_a": 5.11912,
+    "loss_cycle_b": 4.552253,
+    "loss_idt_a": 2.176956,
+    "loss_idt_b": 2.513041,
+    "loss_d_a": 2.710549,
+    "loss_d_b": 2.159385,
+    "lr_g": 0.0002,
+    "lr_d": 0.0002,
+    "epoch_duration_sec": 16.898
+  }
+]

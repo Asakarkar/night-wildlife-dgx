@@ -1,0 +1,18 @@
+[
+  {
+    "epoch": 1,
+    "steps": 5,
+    "loss_g_total": 23.759098,
+    "loss_g_a": 2.184904,
+    "loss_g_b": 3.293742,
+    "loss_cycle_a": 6.493698,
+    "loss_cycle_b": 5.811566,
+    "loss_idt_a": 2.789949,
+    "loss_idt_b": 3.185239,
+    "loss_d_a": 4.310616,
+    "loss_d_b": 2.846666,
+    "lr_g": 0.0002,
+    "lr_d": 0.0002,
+    "epoch_duration_sec": 1.123
+  }
+]

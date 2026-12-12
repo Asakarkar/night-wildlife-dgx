@@ -35,7 +35,13 @@ htmlcov/
 
 # PyTorch / ML artifacts
 checkpoints/
-experiments/
+# Ignore experiment-generated artifacts only
+experiments/**/checkpoints/
+experiments/**/outputs/
+experiments/**/logs/
+experiments/**/*.pth
+experiments/**/*.pt
+experiments/**/*.ckpt
 outputs/
 logs/
 *.log
@@ -47,6 +53,11 @@ logs/
 # Datasets & archives
 datasets/raw/
 datasets/processed/
+!datasets/processed/
+datasets/processed/*
+!datasets/processed/cyclegan/
+datasets/processed/cyclegan/*
+!datasets/processed/cyclegan/manifest.csv
 datasets/manifests/nkhotakota/nkhotakota_camera_traps.json
 datasets/manifests/swg/swg_camera_traps.1.1.json
 datasets/manifests/wcs/wcs_camera_traps.json
