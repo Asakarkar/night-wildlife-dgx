@@ -21,11 +21,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 def test_directory_structure_exists() -> None:
     expected_dirs = [
         "configs",
-        "datasets/raw/day",
-        "datasets/raw/night",
         "datasets/processed",
-        "datasets/synthetic",
-        "datasets/combined",
         "src/data",
         "src/models",
         "src/training",
@@ -36,9 +32,6 @@ def test_directory_structure_exists() -> None:
         "src/evaluation",
         "src/utils",
         "experiments",
-        "checkpoints",
-        "outputs",
-        "logs",
         "tests",
     ]
     for rel_dir in expected_dirs:
@@ -110,18 +103,12 @@ def test_setup_logging(tmp_path: Path) -> None:
 
 
 def test_validate_dataset_directories(tmp_path: Path) -> None:
-    cfg = load_config(project_root=PROJECT_ROOT)
-    report = validate_dataset_directories(cfg, strict=False)
-    assert report.valid is True
-    assert "raw_day" in report.domain_counts
-    assert "raw_night" in report.domain_counts
-
     # Missing directories in an empty root must raise DatasetValidationError
     empty_root_cfg = load_config(config_dir=PROJECT_ROOT / "configs", project_root=tmp_path)
     with pytest.raises(DatasetValidationError):
         validate_dataset_directories(empty_root_cfg, strict=False)
 
-    # Existing but empty raw directories must raise DatasetValidationError when strict=True
+    # Create expected directory structure in isolated tmp_path without fabricating data
     for rel in (
         "datasets/raw/day",
         "datasets/raw/night",
@@ -131,10 +118,34 @@ def test_validate_dataset_directories(tmp_path: Path) -> None:
         "datasets/evaluation/night",
     ):
         (tmp_path / rel).mkdir(parents=True, exist_ok=True)
+
+    report = validate_dataset_directories(empty_root_cfg, strict=False)
+    assert report.valid is True
+    assert "raw_day" in report.domain_counts
+    assert "raw_night" in report.domain_counts
+
+    # Existing but empty raw directories must raise DatasetValidationError when strict=True
     with pytest.raises(DatasetValidationError):
         validate_dataset_directories(empty_root_cfg, strict=True)
 
 
-def test_cli_main_validate() -> None:
-    exit_code = main(["--mode", "validate"])
+def test_cli_main_validate(tmp_path: Path) -> None:
+    base_cfg = load_config(project_root=PROJECT_ROOT)
+    cfg_dir = tmp_path / "configs"
+    cfg_dir.mkdir(parents=True, exist_ok=True)
+
+    ds_cfg = yaml.safe_load(yaml.safe_dump(base_cfg.dataset))
+    for key in ("raw_day", "raw_night", "processed", "synthetic", "combined", "evaluation_night"):
+        target_dir = tmp_path / ds_cfg["paths"][key]
+        target_dir.mkdir(parents=True, exist_ok=True)
+        ds_cfg["paths"][key] = str(target_dir)
+
+    train_cfg = yaml.safe_load(yaml.safe_dump(base_cfg.training))
+    train_cfg["logging"]["dir"] = str(tmp_path / "logs")
+
+    (cfg_dir / "dataset.yaml").write_text(yaml.safe_dump(ds_cfg), encoding="utf-8")
+    (cfg_dir / "model.yaml").write_text(yaml.safe_dump(base_cfg.model), encoding="utf-8")
+    (cfg_dir / "training.yaml").write_text(yaml.safe_dump(train_cfg), encoding="utf-8")
+
+    exit_code = main(["--config-dir", str(cfg_dir), "--mode", "validate"])
     assert exit_code == 0

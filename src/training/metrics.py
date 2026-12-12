@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
@@ -45,15 +46,29 @@ class TrainingMetricsTracker:
         rows = self.to_dicts()
 
         json_path = output_dir / f"{prefix}.json"
-        with json_path.open("w", encoding="utf-8") as handle:
-            json.dump(rows, handle, indent=2)
+        json_tmp = output_dir / f"{prefix}.json.tmp.{os.getpid()}"
+        try:
+            with json_tmp.open("w", encoding="utf-8") as handle:
+                json.dump(rows, handle, indent=2)
+            os.replace(json_tmp, json_path)
+        except Exception:
+            if json_tmp.exists():
+                json_tmp.unlink(missing_ok=True)
+            raise
 
         csv_path = output_dir / f"{prefix}.csv"
+        csv_tmp = output_dir / f"{prefix}.csv.tmp.{os.getpid()}"
         fieldnames = list(rows[0].keys()) if rows else list(EpochMetrics.__dataclass_fields__.keys())
-        with csv_path.open("w", encoding="utf-8", newline="") as handle:
-            writer = csv.DictWriter(handle, fieldnames=fieldnames)
-            writer.writeheader()
-            if rows:
-                writer.writerows(rows)
+        try:
+            with csv_tmp.open("w", encoding="utf-8", newline="") as handle:
+                writer = csv.DictWriter(handle, fieldnames=fieldnames)
+                writer.writeheader()
+                if rows:
+                    writer.writerows(rows)
+            os.replace(csv_tmp, csv_path)
+        except Exception:
+            if csv_tmp.exists():
+                csv_tmp.unlink(missing_ok=True)
+            raise
 
         return json_path, csv_path

@@ -29,7 +29,7 @@ loss_weights:
 pool_size: 50
 
 amp:
-  enabled: false
+  enabled: false # Unsupported in CycleGANTrainer (FP32 only; setting true raises ConfigurationError)
 
 checkpoints:
   dir: "checkpoints"

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 from typing import Any
 
@@ -21,10 +22,12 @@ def save_checkpoint(
     epoch: int,
     global_step: int,
     metrics_history: list[dict[str, Any]] | None = None,
+    rng_state: dict[str, Any] | None = None,
+    image_pools: dict[str, Any] | None = None,
 ) -> Path:
-    """Persist full CycleGAN training state to disk."""
+    """Persist full CycleGAN training state to disk atomically."""
     checkpoint_path.parent.mkdir(parents=True, exist_ok=True)
-    payload = {
+    payload: dict[str, Any] = {
         "epoch": epoch,
         "global_step": global_step,
         "model_state_dict": model.state_dict(),
@@ -34,7 +37,19 @@ def save_checkpoint(
         "scheduler_d_state_dict": scheduler_d.state_dict(),
         "metrics_history": metrics_history or [],
     }
-    torch.save(payload, checkpoint_path)
+    if rng_state is not None:
+        payload["rng_state"] = rng_state
+    if image_pools is not None:
+        payload["image_pools"] = image_pools
+
+    tmp_path = checkpoint_path.with_name(f"{checkpoint_path.name}.tmp.{os.getpid()}")
+    try:
+        torch.save(payload, tmp_path)
+        os.replace(tmp_path, checkpoint_path)
+    except Exception:
+        if tmp_path.exists():
+            tmp_path.unlink(missing_ok=True)
+        raise
     return checkpoint_path
 
 

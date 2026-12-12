@@ -6,12 +6,14 @@ import argparse
 import sys
 from pathlib import Path
 
+from src.data import UnpairedCycleGANDataset, create_cyclegan_dataloader
 from src.data.dataset_report import generate_dataset_report, save_dataset_report
 from src.data.downloader.selective_downloader import SelectiveDownloader
 from src.data.validation import validate_dataset_directories
-from src.utils.config import load_config
+from src.training import CycleGANTrainer
+from src.utils.config import ProjectConfig, load_config
 from src.utils.device import detect_device
-from src.utils.exceptions import NightWildlifeGANError
+from src.utils.exceptions import ConfigurationError, NightWildlifeGANError
 from src.utils.logging import setup_logging
 
 
@@ -29,9 +31,27 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--mode",
-        choices=["validate", "info", "download", "audit-data"],
+        choices=["validate", "info", "download", "audit-data", "train"],
         default="validate",
-        help="Execution mode: validate, info, download (selective), or audit-data.",
+        help="Execution mode: validate, info, download (selective), audit-data, or train.",
+    )
+    parser.add_argument(
+        "--resume",
+        type=Path,
+        default=None,
+        help="Optional checkpoint path to resume CycleGAN training from (--mode train).",
+    )
+    parser.add_argument(
+        "--epochs",
+        type=int,
+        default=None,
+        help="Optional total epochs override when running --mode train.",
+    )
+    parser.add_argument(
+        "--run-name",
+        type=str,
+        default=None,
+        help="Optional run subdirectory under checkpoints/outputs/experiments (--mode train).",
     )
     parser.add_argument(
         "--strict-data",
@@ -50,6 +70,24 @@ def build_parser() -> argparse.ArgumentParser:
         help="Optional JSON output path when running --mode audit-data.",
     )
     return parser
+
+
+def _resolve_resume_checkpoint(
+    config: ProjectConfig,
+    checkpoint_dir: Path,
+    cli_resume: Path | None,
+) -> Path | None:
+    if cli_resume is not None:
+        return cli_resume if cli_resume.is_absolute() else (config.project_root / cli_resume).resolve()
+
+    ckpt_cfg = config.training.get("checkpoints", {})
+    if not bool(ckpt_cfg.get("resume", False)):
+        return None
+
+    resume_epoch = ckpt_cfg.get("resume_epoch")
+    if resume_epoch is not None:
+        return checkpoint_dir / f"cyclegan_epoch_{int(resume_epoch):04d}.pth"
+    return checkpoint_dir / "cyclegan_latest.pth"
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -125,6 +163,68 @@ def main(argv: list[str] | None = None) -> int:
             if args.report_out is not None:
                 save_dataset_report(audit, args.report_out)
                 logger.info("Saved dataset audit report to %s", args.report_out)
+        elif args.mode == "train":
+            if args.epochs is not None:
+                if args.epochs <= 0:
+                    raise ConfigurationError(f"--epochs must be positive, got {args.epochs}.")
+                config.training["epochs"]["total"] = int(args.epochs)
+
+            ckpt_base = config.resolve_path(config.training["checkpoints"]["dir"])
+            out_base = config.resolve_path(log_cfg.get("outputs_dir", "outputs"))
+            exp_base = config.resolve_path(log_cfg.get("experiments_dir", "experiments"))
+            if args.run_name:
+                ckpt_dir = ckpt_base / args.run_name
+                outputs_dir = out_base / args.run_name
+                experiments_dir = exp_base / args.run_name
+            else:
+                ckpt_dir = ckpt_base
+                outputs_dir = out_base
+                experiments_dir = exp_base
+
+            resume_path = _resolve_resume_checkpoint(config, ckpt_dir, args.resume)
+
+            dataloader = create_cyclegan_dataloader(
+                config,
+                random_pair=True,
+                use_processed=True,
+                is_train=True,
+            )
+            eval_dataset = UnpairedCycleGANDataset.from_config(
+                config,
+                random_pair=False,
+                use_processed=True,
+                is_train=False,
+            )
+            first_eval = eval_dataset[0]
+            eval_sample = {
+                "A": first_eval["A"].unsqueeze(0),
+                "B": first_eval["B"].unsqueeze(0),
+            }
+
+            trainer = CycleGANTrainer(
+                config=config,
+                logger=logger,
+                checkpoint_dir=ckpt_dir,
+                outputs_dir=outputs_dir,
+                experiments_dir=experiments_dir,
+            )
+            logger.info(
+                "Starting CycleGAN training on processed dataset (%d samples/epoch, total_epochs=%d, resume=%s).",
+                len(dataloader.dataset),
+                trainer.total_epochs,
+                str(resume_path) if resume_path is not None else "None",
+            )
+            summary = trainer.fit(
+                dataloader,
+                resume_path=resume_path,
+                eval_sample=eval_sample,
+            )
+            logger.info(
+                "Training finished -> epochs_completed=%d, global_step=%d, metrics_csv=%s",
+                summary["epochs_completed"],
+                summary["global_step"],
+                summary["metrics_csv"],
+            )
 
         return 0
 

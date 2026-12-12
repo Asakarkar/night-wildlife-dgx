@@ -102,6 +102,10 @@ class UnpairedCycleGANDataset(Dataset[dict[str, Any]]):
         self.seed = seed
         self._rng = random.Random(seed)
 
+    def reseed(self, seed: int) -> None:
+        """Reset the dataset RNG for independent DataLoader workers."""
+        self._rng = random.Random(seed)
+
     @classmethod
     def from_config(
         cls,
@@ -175,6 +179,19 @@ class UnpairedCycleGANDataset(Dataset[dict[str, Any]]):
         }
 
 
+def _seed_dataloader_worker(worker_id: int) -> None:
+    """Seed Python, NumPy, and dataset RNG independently per DataLoader worker."""
+    worker_info = torch.utils.data.get_worker_info()
+    if worker_info is None:
+        return
+    base_seed = worker_info.seed % (2**32)
+    random.seed(base_seed)
+    np.random.seed(base_seed)
+    dataset = worker_info.dataset
+    if hasattr(dataset, "reseed"):
+        dataset.reseed(worker_info.seed)
+
+
 def create_cyclegan_dataloader(
     config: ProjectConfig,
     random_pair: bool = True,
@@ -207,4 +224,5 @@ def create_cyclegan_dataloader(
         pin_memory=bool(loader_cfg.get("pin_memory", False)) and torch.cuda.is_available(),
         drop_last=bool(loader_cfg.get("drop_last", True)),
         generator=generator,
+        worker_init_fn=_seed_dataloader_worker if workers > 0 else None,
     )
